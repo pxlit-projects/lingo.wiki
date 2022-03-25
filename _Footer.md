@@ -1,0 +1,1 @@
+Project 1TIN 2022 - Lingo- [Terug naar de wiki startpagina](https://github.com/pxlit-projects/lingo/wiki)
