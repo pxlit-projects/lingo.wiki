@@ -200,10 +200,6 @@ Als alle conflicten in alle bestanden opgelost zijn, kan je op *Commit Staged* k
 Het is mogelijk dat de lectoren wijzigingen maken aan de originele startcode (de repository waarvan je online team repository een kopie is). 
 Om deze wijzigingen in jouw project te krijgen ga je als volgt te werk:
 
-#### Bij de eerste wijziging
-
-Als je voor het eerst wijzigingen van de originele startcode gaat binnen halen, dan moet je eenmalig een git configuratie uitvoeren: 
-
 * Open een command prompt en ga naar de folder waarin je lokale clone van de repository staat (Via het menu bovenaan kan je een command prompt openen die onmiddelijk naar de juiste folder wijst: *Git -> Open Repository in Command Prompt*).
     * Type het commando **_git pull upstream main_**. Dit commando haalt de commits van de lectoren binnen en probeert deze te mergen met jouw laatste commit. (Ter info: het commando _git pull origin main_ haalt de commits van de online repository van je team binnen.)
     * **Let op: lokale wijzigingen die niet in een commit zitten, gaan bij een *Pull* mogelijks verloren!!!**
