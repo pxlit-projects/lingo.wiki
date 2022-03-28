@@ -8,7 +8,7 @@ Iedere speler krijgt een Lingokaart met 25 even of oneven getallen waarvan er al
 Deze getallen variëren van nummer 1 tot en met 70. 
 Het ene team krijgt hierbij een kaart met oneven getallen en het andere team een kaart met even getallen. 
 Het is de bedoeling om een rij van 5 getallen (horizontaal, verticaal of diagonaal) weg te strepen. 
-Indien dit lukt, is LINGO behaald en wint die speler het spel.
+Indien dit lukt, is LINGO behaald en krijgt die speler 100 punten.
 
 ![Voorbeeld lingo kaart](images/lingo_card.png)
 
@@ -46,6 +46,8 @@ Ongeldige woorden zijn:
 
 Als het woord na vijf pogingen niet is geraden, volgt een beurtwissel en mag de andere speler een zesde poging wagen met een bonusletter. 
 Als deze poging ook mislukt, is het woord niet geraden en is de woordpuzzel afgelopen. Er mogen dan geen ballen gepakt worden, maar de tegenstander blijft wel aan de beurt met een nieuw woord.
+
+Voor het raden van het juiste woord, krijgt de speler 25 punten.
 
 ## Nummer trekken
 
