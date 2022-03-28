@@ -4,7 +4,7 @@ Werken met git is een belangrijk onderdeel van het project.
 Als je de basisconcepten van git nog niet goed begrijpt, bekijk dan zeker eens het volgend materiaal:
 
 * Pluralsight
-     * [Basisconcepten van Git](https://www.pluralsight.com/courses/code-school-git-real)
+     * [Getting started with Git](https://app.pluralsight.com/library/courses/getting-started-git)
      * [Hoe werkt Git onder de motorkap?](https://www.pluralsight.com/courses/how-git-works)
 * [Git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 
@@ -18,7 +18,7 @@ Om verder te kunnen gaan heb je een github account nodig. Als je er nog geen heb
 
 Jouw lector zal je een teamnaam toewijzen. Deze zal de vorm _Lingo[nn]_ hebben waarbij _[nn]_ een volgnummer is. Bijvoorbeeld: _Lingo04_.
 
-# *Als je een teamnaam hebt gekregen ga je naar de volgende url: [https://classroom.github.com/g/RjldaIYQ](https://classroom.github.com/g/RjldaIYQ)*
+# *Als je een teamnaam hebt gekregen ga je naar de volgende url: [https://classroom.github.com/a/yJCTWySl](https://classroom.github.com/a/yJCTWySl)*
 
 Op deze pagina heb je twee mogelijkheden:
 * 'Join' een team dat al bestaat (een ander teamlid heeft het team al aangemaakt)
@@ -57,9 +57,32 @@ In deze handleiding tonen we hoe je Visual Studio kan gebruiken om met git te we
 
 Nu heb je een lokale kopie van de online team repository en kan je aan de frontend en backend beginnen werken.
 
+## Configureer een link met de originele repository van de lectoren (upstream)
+
+De lectoren kunnen (en zullen) wijzigingen doen aan de orginele startcode. Bijvoorbeeld, door een test toe te voegen of te verbeteren. 
+Deze wijzigingen dienen dan ook doorgevoerd te worden in de repository van je team (origin).
+
+Doorloop de volgende stappen **vooraleer je aan het project begint te programmeren**:
+
+* Ga in Visual Studio in het menu bovenaan naar *Git -> Manage Remotes...*
+     * Er is 1 remote geconfigureerd, namelijk de *origin*. Deze wijst naar de online repository van je team. 
+* Voeg een nieuwe remote **_upstream_** toe die wijst naar de online repository van de lectoren
+     * Klik op de *Add* knop.
+         * Name: *upstream*
+         * Fetch: https://github.com/pxlit-projects/lingo.git
+         * Push: https://github.com/pxlit-projects/lingo.git   
+     * Klik op *Save*
+
+Als de _upstream_ repository geconfigureerd is, dan kan je de nieuwe commits van de upstream repository binnen halen en mergen als volgt: 
+
+* Open een command prompt en ga naar de folder waarin je lokale clone van de repository staat (Via het menu bovenaan kan je een command prompt openen die onmiddelijk naar de juiste folder wijst: *Git -> Open in Command Prompt*).
+    * Type het commando **_git pull upstream main --allow-unrelated-histories_**. Dit commando haalt de commits van de lectoren binnen en probeert deze te mergen met jouw laatste commit.
+    * Type het commando **_git push origin main_**. Dit commando zal de wijzigingen pushen naar de online repository van je team (origin).
+    * Na het pushen breng je de andere teamleden op de hoogte zodat zijn een pull van de _origin_ kunnen doen.
+
 # Aan de slag
 Om functionaliteit toe te voegen aan de frontend of backend open je de gewenste bestanden in je favoriete tool. 
-Voor de frontend kan dit _WebStorm_ of _Visual Studio Code_ zijn. Voor de backend open je het .sln bestand (solution) in _Visual Studio 2019_.
+Voor de frontend kan dit _WebStorm_ of _Visual Studio Code_ zijn. Voor de backend open je het .sln bestand (solution) in _Visual Studio 2022_.
 
 Je kan bestanden toevoegen, wijzigen of wissen. 
 Git zal automatisch detecteren welke bestanden gewijzigd, toegevoegd of gewist zijn.
@@ -69,7 +92,7 @@ Als je klaar bent met een stuk code, dan deel je deze code best met je teamgenot
 Hiervoor doorloop je 3 stappen:
 
 1. Maak een **lokale commit** (een lokaal restore point) waarin je wijzigingen vervat zitten.
-2. Voeg deze commit toe aan de online versie van de code door een **push** te doen naar de **remote** *repository*.
+2. Voeg deze commit toe aan de online versie van de code door een **push** te doen naar de **remote** *repository* (origin).
 3. Vraag aan je teamgenoten om de nieuwe versie van de code binnen te halen door ze een **pull** te laten doen.
 
 Waar nodig gaat git code van jou automatisch samenvoegen met de code van anderen (**merge commit**). 
@@ -181,25 +204,7 @@ Om deze wijzigingen in jouw project te krijgen ga je als volgt te werk:
 
 Als je voor het eerst wijzigingen van de originele startcode gaat binnen halen, dan moet je eenmalig een git configuratie uitvoeren: 
 
-* Ga in het menu bovenaan naar *Git -> Manage Remotes...*
-     * Er is 1 remote geconfigureerd, namelijk de *origin*. Deze wijst naar de online repository van je team. 
-* Voeg een nieuwe remote **_upstream_** toe die wijst naar de online repository van de lectoren
-     * Klik op de *Add* knop.
-         * Name: *upstream*
-         * Fetch: https://github.com/pxlit-projects/lingo.git
-         * Push: https://github.com/pxlit-projects/lingo.git   
-     * Klik op *Save*
-
-Als de _upstream_ repository geconfigureerd is, dan kan je de nieuwe commits van de upstream repository binnen halen en mergen als volgt: 
-
-* Open een command prompt en ga naar de folder waarin je lokale clone van de repository staat (Via het menu bovenaan kan je een command prompt openen die onmiddelijk naar de juiste folder wijst: *Git -> Open Repository in -> Command Prompt*).
-    * Type het commando **_git pull upstream main --allow-unrelated-histories_**. Dit commando haalt de commits van de lectoren binnen en probeert deze te mergen met jouw laatste commit (**Let op: lokale wijzigingen die niet in een commit zitten, gaan bij een *Pull* mogelijks verloren!!!**).
-* Sluit de command prompt. In het _Branch History_ venster zie je nu commits (die van de lectoren en eventueel een merge commit) die je kan pushen naar de online repository van je team (_origin_). Mogelijks is bij de pull de merge niet gelukt door conflicten en zal je niet kunnen pushen. Los dan eerst de conflicten op zoals omschreven in de sectie *Merge conflicten*. Kies bij het mergen steeds voor de versie van de lectoren (remote). Commit de merge en probeer dan nog eens te pushen.
-* Na het pushen breng je de andere teamleden op de hoogte zodat zijn een pull van de _origin_ kunnen doen.
-
-#### Bij de volgende wijzigingen
-
-* Open een command prompt en ga naar de folder waarin je lokale clone van de repository staat (Via het menu bovenaan kan je een command prompt openen die onmiddelijk naar de juiste folder wijst: *Git -> Open Repository in -> Command Prompt*).
+* Open een command prompt en ga naar de folder waarin je lokale clone van de repository staat (Via het menu bovenaan kan je een command prompt openen die onmiddelijk naar de juiste folder wijst: *Git -> Open Repository in Command Prompt*).
     * Type het commando **_git pull upstream main_**. Dit commando haalt de commits van de lectoren binnen en probeert deze te mergen met jouw laatste commit. (Ter info: het commando _git pull origin main_ haalt de commits van de online repository van je team binnen.)
     * **Let op: lokale wijzigingen die niet in een commit zitten, gaan bij een *Pull* mogelijks verloren!!!**
 * Sluit de command prompt. In het _Branch History_ venster zie je nu commits (die van de lectoren en eventueel een merge commit) die je kan pushen naar de online repository van je team (_origin_).
