@@ -27,15 +27,16 @@ Op de pagina over de [frontend](Frontend) kan je nog wat extra tips vinden.
 
 ## Het spel
 
-Een speler kan een account aanmaken en hiermee inloggen. Een quizmaster (apart bestaand account) kan een lijst van geregistreerde spelers opvragen en een spel starten tussen twee van deze spelers.
+Een speler kan een account aanmaken en hiermee inloggen. Een quizmaster (apart bestaand account) kan zoeken naar geregistreerde spelers en een spel starten tussen twee van deze spelers.
 
 Een speler kan zien in welke spelen hij/zij momenteel actief is. Typisch zal dit er eentje zijn. Uiteraard heeft de speler dan de mogelijkheid om dit spel te *joinen* en mee te spelen. Voor het exacte verloop van het spel, ga naar [de spelregels](Spelregels). 
 
-Bij het spelen van het spel moet de gebruiker correcte info krijgen over de status van het spel. Het moet bijvoorbeeld ten alle tijden duidelijk zijn welke speler aan de beurt is. Bij het raden van woorden moeten de letters de juiste kleur krijgen en moet het duidelijk zijn hoeveel pogingen de speler nog over heeft. Ook de tijdslimiet moet getoond worden aan de gebruiker. Wanneer de beurt naar de andere speler gaat, moet dat zichtbaar zijn en moet het ook duidelijk zijn ***waarom*** dat het geval is. (ongeldig woord, tijd op of geen pogingen meer)
+Bij het spelen van het spel moet de gebruiker correcte info krijgen over de status van het spel. Het moet bijvoorbeeld ten alle tijden duidelijk zijn welke speler aan de beurt is. Bij het raden van woorden moeten de letters de juiste kleur krijgen en moet het duidelijk zijn hoeveel pogingen de speler nog over heeft. Wanneer de beurt naar de andere speler gaat, moet dat zichtbaar zijn en moet het ook duidelijk zijn ***waarom*** dat het geval is. (ongeldig woord of geen pogingen meer)
 
-Bij het rapen van een bal moet de speler zien wel type bal (en eventueel welk nummer) er gerapen werd en wat het effect op de Lingokaart is.
+Bij het rapen van een bal moet de speler zien wel type bal (en eventueel welk nummer) er geraapt werd en wat het effect op de Lingokaart is.
 
-Wanneer er een speler het spel wint door LINGO of door 3 groene ballen, stopt het spel onmiddellijk en moet dit duidelijk getoond worden aan beide spelers.
+Een speler kan tijdens het spel punten verdienen door een puzzel op te lossen (25 punten) of een LINGO op de kaart te halen (100 punten). 
+Nadat alle puzzels (4 puzzels voor de minimale vereisten) opgelost zijn, stopt het spel en wint de speler met de meeste punten. Het moet duidelijk getoond worden wie de winnaar is.
 
 Na afloop van het spel wordt de speler terug gebracht naar het hoofdscherm met de mogelijkheid om een nieuw spel te starten. Eventueel kan er eerst nog een overzicht van het afgelopen spel getoond worden.
 
@@ -47,9 +48,9 @@ We geven een overzicht van de minimale vereisten voor dit project. Als deze mini
 
 * Registratie van nieuwe gebruiker.
 * Inloggen met bestaande gebruiker.
-* Overzicht wachtruimte voor gewone speler en quizmaster.
-* Quizmaster kan nieuw standaard spel tussen 2 spelers opstarten.
-* Standaard spel: vijfletterwoorden raden, ballen rapen, Lingokaarten van 25 cijfers, alle types van ballen. (cijfer, groen, rood, vraagteken), 5 pogingen, ongeldige woorden herkennen, vaste tijdslimiet voor poging.
+* De quizmaster kan een nieuw spel opstarten door te zoeken naar geregistreerde spelers en er 2 te selecteren voor een nieuw spel.
+* Wachtruimte waar een gewone speler de spelen (typisch 1) te zien krijgt waar hij aan kan deelnemen.
+* Standaard spel: vijfletterwoorden raden, ballen rapen, Lingokaarten van 25 cijfers en 2 types van ballen(blauw met cijfer, rood), 5 pogingen, ongeldige woorden herkennen, geen tijdslimiet voor poging.
 * Voldoende foutmeldingen en feedback naar de gebruiker.
 * Einde van het spel: winnaar tonen en terug naar startscherm.
 
@@ -63,20 +64,17 @@ Wanneer de minimale vereisten van hierboven voldaan zijn, kunnen er extra's naar
 
 We geven enkele ideeën, maar jullie zijn zeker vrij om - in samenspraak met de docenten - een eigen idee als extra te implementeren.
 
-* TODO ? custom game met allerlei settings voor tijdslimiet, lengte van woorden, grootte Lingokaart, ...
-* TODO ? practice mode met enkel woorden raden?
-* TODO ? AI speler (evt. met verschillende niveaus)
-* TODO ? drie spelers?
-* TODO ? andere quizmaster opties als die er zouden komen?
-* TODO ? statistieken van geraden woorden -> gemiddeld aantal pogingen nodig, meest voorkomende letters, etc)=
-* TODO ? random woord als hint?
-* TODO ? hulp met nog niet gebruikte letters (zoals in Wordle) -> instelbaar bij opstarten van spel
-* TODO ? Animaties, sounds, ...
-* TODO ? History, speler ranking, ...
-* TODO ? Hosting
-* TODO ? Chat functie
-* TODO ? 
-
+* Custom game met allerlei settings voor lengte van woorden, aantal puzzels, ...
+* Speciale puzzels toevoegen aan het spel (bv. 10-letter woord waarbij de letters 1 voor 1 verschijnen)
+* Speciale ballen toevoegen (bv. 3 groene ballen = bonus, blauwe bal met vraagteken = nummer kiezen om weg te strepen, ...)
+* Beperkte tijd om te antwoorden
+* Animatie bij het tonen van de overeenkomende letters (verschijnen, geluid)
+* Het "kraken": de tegenspeler kan 1x in het spel de beurt van de tegenspeler kapen en een antwoord geven op de huidige puzzel
+* Ranking van spelers bijhouden
+* Spelen tegen een AI
+* De applicatie hosten op een server
+* Chatfunctie
+* ...
 
 ### Wat met kleinere of grotere teams?
 In uitzonderlijke gevallen kan het voorvallen dat een team niet uit 4 personen bestaat. In dat geval is de puntenverdeling als volgt:
@@ -88,7 +86,7 @@ In uitzonderlijke gevallen kan het voorvallen dat een team niet uit 4 personen b
 
 Aangezien jullie in team gaan werken, zullen jullie een git repository gebruiken om de laatste versie van jullie project voor iedereen beschikbaar te maken. Jullie hebben in het vak Web Essentials enkele opdrachten in git moeten uitvoeren, dus hebben al enige kennis hiervoor. Meer uitleg over het werken met git voor dit project vind je op de [Git pagina](Git)
 
-Voorzie ook een communicatietool waarmee jullie makkelijk met elkaar kunnen communiceren wanneer jullie niet samen zitten. De keuze is vrij, tools als Slack, Discord, Microsoft Teams, ... zijn allemaal prima opties hiervoor.
+Als communicatietool voor het team maken jullie gebruik van MS Teams. Dit gaat vooral handig zijn buiten de contacturen. Je maakt hiervoor een team "Lingo[nn]" waaraan je de lector van jouw klas ook aan toevoegd.
 
 Om jullie een duidelijk overzicht te geven van de verschillende componenten die geïmplementeerd moeten worden, hebben we al een lijst met [user stories](User-stories) voorzien. Neem zeker eens een kijkje, het hele project wordt opgedeeld in een aantal subtaken, om het geheel **overzichtelijk** en **opdeelbaar** te maken.
 
@@ -106,14 +104,12 @@ Precieze info kan je vinden in de [studiegids](https://ibamaflexweb.pxl.be/BMFUI
 
 ## <a name="opvolging"></a>Opvolging
 
-We maken per team een MS Team aan waarin jullie kunnen communiceren met elkaar en de vaklectoren. Feedback- en evaluatiemomenten vinden plaats in deze teams. Jullie zorgen dat jullie beschikbaar zijn in MS Teams gedurende elke sessie van het project. (de hele duur!)
-
 Er zullen enkele tussentijdse deadlines plaatsvinden, om jullie vooruitgang beter in te kunnen schatten. 
 Jullie kunnen hier telkens al een punt mee verdienen dat in het eindresultaat meegeteld zal worden.
 
 **Deadline 1 - Week 3:** Registratie en login moet werken. (1 punt)
 
-**Deadline 2 - Week 5:** Wachtruimte, spel starten door quizmaster, woorden raden. (2 punten)
+**Deadline 2 - Week 5:** Spel aanmaken (quizmaster), 1 woordpuzzel kunnen spelen. (2 punten)
 
 **Finale versie - Week 7:** Eindpresentatie. Resultaat afgewerkte applicatie/game.
 
