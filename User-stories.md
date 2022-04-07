@@ -30,7 +30,7 @@
 | Story ID             | 1                                                            |
 | :------------------- | :----------------------------------------------------------- |
 | Naam                 | Als gebruiker kan ik mij registreren zodat ik toegang krijg tot de spelomgeving. |
-| Screen               | Registration  screen                                         |
+| Screen               | Registration screen                                         |
 | Type                 | Frontend (backend is reeds volledig)                         |
 | Script               | Als gebruiker die zich wenst te registreren vul ik de volgende informatie in:<br />-    E-mailadres  <br/>-    Username <br/>-    Wachtwoord  <br />-    Wachtwoord verificatie<br />Wanneer de gebruiker klikt op de "Registreer"-knop wordt gecontroleerd of alle velden ingevuld zijn. Daarna wordt gecontroleerd of beide ingevulde wachtwoorden identiek zijn en voldoen aan volgende regels:<br />Controleer vooraleer je het wachtwoord doorstuurt naar de backend dat het wachtwoord min. uit 6 karakters bestaat.<br />De ingevulde gegevens worden vervolgens verstuurd naar de backend. Indien de registratie succesvol is verlopen, wordt het login-scherm getoond zodat de gebruiker kan inloggen. Indien er een fout is opgetreden wordt de foutboodschap getoond. |
 | Deadline             | week 3                                                       |
@@ -61,7 +61,7 @@
 | Story ID            | 3                                                            |
 | :------------------ | :----------------------------------------------------------- |
 | Naam                | Als quizmaster krijg ik een overzicht van alle spelers te zien. |
-| Screen              | Quizmaster pagina                                            |
+| Screen              | Quizmaster screen                                            |
 | Type                | Frontend (Backend is reeds volledig)                               |
 | Script              | Als ingelogde quizmaster kan ik op de quizmaster pagina een overzicht zien van alle geregistreerde spelers. |
 | Deadline            | Week 5                                                       |
@@ -77,7 +77,7 @@
 | Story ID            | 4                                                           |
 | :------------------ | :----------------------------------------------------------- |
 | Naam                | Als quizmaster kan ik een spel aanmaken voor twee spelers.   |
-| Screen              | Quizmaster pagina                                            |
+| Screen              | Quizmaster screen                                            |
 | Type                | Frontend en backend                                          |
 | Script              | Als quizmaster kan ik twee spelers selecteren uit de lijst van geregistreerde spelers waarna de knop "Start spel" enabled wordt. Wanneer op de knop "Start spel" wordt ingedrukt, dan wordt in de backend een nieuw Game aangemaakt voor de geselecteerde spelers en opgeslagen in de databank. Er worden 4 puzzels (StandardWordPuzzle) met woorden van 5 letters aangemaakt die tijdens het spel opgelost moeten. Dit zijn de standaardwaarden in de GameSettings. |
 | Deadline            | Week 5                                                       |
@@ -119,3 +119,87 @@
   - [ ] \_01\_CreateStandardWordPuzzle\_ShouldRetrieveAWordDictionaryAndUseItToCreateThePuzzle
 - GameServiceTests
   - [ ] \_01\_CreateGameForUsers\_ShouldCreatePuzzlesAGameAndAddItToTheRepository
+
+       
+### <a name="story5">User story 5</a>
+
+#### Beschrijving
+
+| Story ID            | 5                                                           |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler krijg ik een overzicht van alle spellen die voor mij zijn aangemaakt door de quizmaster.   |
+| Screen              | Waitingroom screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              | Als speler zie ik in de waiting room alle spellen die de quizmaster voor mij heeft aangemaakt.  |
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - De speler ziet alle spellen die voor hem zijn aangemaakt.|
+| Backend URL         | http://{host}:{port}/api/Game/my-scheduled-games       |
+| Frontend pagina's   | waitingroom.html<br/>js/waitingroom.js                   |
+
+#### Backend testen
+- GameServiceTests
+  - [ ] \_05\_GetGamesFor\_ShouldUseTheRepository
+
+### <a name="story6">User story 6</a>
+
+#### Beschrijving
+
+| Story ID            | 6                                                           |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler kan ik één van de voor mij aangemaakte spellen openen.   |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              | Als speler open ik één van de voor mij aangemaakt vanuit de waiting room. Aan de hand van het gameId worden alle gegevens van het spel opgehaald uit de backend. De speler krijgt de reeds onthulde letters van het te raden woord te zien.|
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - De speler kan ik de details van een spel openen.<br/> - Als speler zie ik de reeds onthulde letters.|
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}       |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+- GameServiceTests
+  - [ ] \_02\_GetById\_ShouldUseTheRepository
+
+### <a name="story7">User story 7</a>
+
+#### Beschrijving
+
+| Story ID            | 7                                                           |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler kan ik het woord raden als het mijn beurt is.   |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              | Als speler zie ik duidelijk of het mijn beurt is om het woord te raden. Ik kan een woord intypen en het versturen naar de backend voor controle.  Dan is ik één van de voor mij aangemaakt vanuit de waiting room. Aan de hand van het gameId worden alle gegevens van het spel opgehaald uit de backend. De speler krijgt de reeds onthulde letters van het te raden woord te zien.|
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - Als het mijn beurt is kan ik een een antwoord intypen en doorsturen.<br/> - Als speler zie ik de reeds onthulde letters.|
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}/submit-answer       |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+- WordGuessTests
+     _01_Constructor_WordAndSolutionHaveDifferentLengths_ShouldThrowArgumentException
+     _02_Constructor_ShouldSetWordPropertyCorrectly
+     _03_Constructor_BasicCases_ShouldSetLetterMatchesCorrectly
+     _04_Constructor_DuplicateLetterCases_ShouldSetLetterMatchesCorrectly
+
+- GameServiceTests
+  - [ ] \_03\_SubmitAnswer\_ShouldRetrieveTheGameAndSubmitTheAnswerOnIt
+- GameTests
+  - [ ] _03_SubmitAnswer_ItsNotThePlayersTurn_ShouldThrowApplicationException
+     _04_SubmitAnswer_PuzzleIsFinished_ShouldThrowApplicationException
+     _05_SubmitAnswer_ValidSubmission_ShouldKeepTurn
+     _06_SubmitAnswer_SubmissionCausesLosingTurn_ShouldRevealAPartOfThePuzzleAndGiveTurnToOpponent
+     _07_SubmitAnswer_SubmissionCausesPuzzleToFinish_ShouldRewardPlayerForSolvingThePuzzle
+
+
+
+- StandardWordPuzzleTest
+  - [ ]      _09_SubmitAnswer_IncorrectExistingWord_ShouldRegisterAGuessAndIndicateThatTheTurnIsNotLost
+     _10_SubmitAnswer_AnswerInLowerCase_ShouldConvertAnswerToUpperCase
+     _11_SubmitAnswer_LengthOfAnswerIsNotTheSameAsLengthOfSolution_ShouldNotRegisterAGuessAndIndicateThatTheTurnIsLost
+     _12_SubmitAnswer_WordNotInDictionary_ShouldNotRegisterAGuessAndIndicateThatTheTurnIsLost
+     _13_SubmitAnswer_Already4GuessesMade_AnswerIsAnIncorrectExistingWord_ShouldRegisterAFifthGuessAndIndicateThatTheTurnIsLost
+     _14_SubmitAnswer_Already5GuessesMadeByOpponent_AnswerIsAnIncorrectExistingWord_ShouldRegisterASixthGuessAndKeepTheTurn
+     _15_SubmitAnswer_ShouldRevealTheCorrectlyPositionedLetters
+
+
+
