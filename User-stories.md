@@ -4,24 +4,38 @@
 
 | Story ID           | Naam                                                         |
 | :----------------- | :----------------------------------------------------------- |
+| [Story 0](#story0) | Als gebruiker krijg ik een overzicht van alle teamleden.     |
 | [Story 1](#story1) | Als gebruiker kan ik mij registreren.                        |
 | [Story 2](#story2) | Als geregistreerde gebruiker kan ik inloggen.                |
 | [Story 3](#story3) | Als quizmaster krijg ik een overzicht van alle geregistreerde spelers. |
-| [Story 4](#story4) | Als quizmaster start ik een spel voor twee geregistreerde spelers. |
-| [Story 5](#story5) | Als speler krijg ik een overzicht van alle spellen die voor mij zijn aangemaakt door de quizmaster.                            |
-|                    | Als ingelogde gebruiker wacht ik tot er een spel wordt gestart. |
-|                    |                                                              |
-|                    |                                                              |
-|                    |                                                              |
-|                    |                                                              |
-|                    |                                                              |
-|                    |                                                              |
+| [Story 4](#story4) | Als quizmaster kan ik een spel aanmaken voor twee geregistreerde spelers. |
+| [Story 5](#story5) | Als speler krijg ik een overzicht van alle spellen die voor mij zijn aangemaakt door de quizmaster. |
+| [Story 6](#story6) | Als speler kan ik één van de voor mij aangemaakte spellen openen.  |
+| [Story 7](#story7) | Als speler krijg ik 5 pogingen om een woord te raden als het mijn beurt is.        |
+| [Story 8](#story8) | Als speler krijg ik een beloning voor het oplossen van een woordpuzzel.   |
+| [Story 9](#story9) | Als speler krijg ik de beurt en een extra letter als mijn tegenstander een woordpuzzel niet heeft opgelost. |                    |                                                              |
+| [Story 10](#story10) |  Als speler zie ik mijn kaart met nummers.                                                              |
+| [Story 11](#story11) |  Als speler die een woordpuzzel correct oplost, mag ik twee ballen rapen uit de ballenbak.                                                            |
 |                    |                                                              |
 |                    |                                                              |
 |                    |                                                              |
 
 
 ## User story details
+
+### <a name="story0">User story 0</a>
+
+#### Beschrijving
+
+| Story ID             | 0                                                           |
+| :------------------- | :----------------------------------------------------------- |
+| Naam                 | Als gebruiker krijg ik een overzicht van alle teamleden. |
+| Screen               | Team screen                                         |
+| Type                 | Frontend                       |
+| Script               | Als gebruiker kan ik navigeren naar de team-pagina waar alle ontwikkelaars van het team worden voorgesteld. Van ieder teamlid staat een foto met naam op de pagina. |
+| Deadline             | week 3                                                       |
+| Acceptance  criteria | - Vanaf het hoofdscherm (index.hmtml) kan ik navigeren naar de team pagina.<br/>- Een foto met naam van alle teamleden is aanwezig op de pagina team.html.<br /> |
+| Frontend pagina's    | team.html<br/>      |
 
 ### <a name="story1">User story 1</a>
 
@@ -32,7 +46,7 @@
 | Naam                 | Als gebruiker kan ik mij registreren zodat ik toegang krijg tot de spelomgeving. |
 | Screen               | Registration screen                                         |
 | Type                 | Frontend (backend is reeds volledig)                         |
-| Script               | Als gebruiker die zich wenst te registreren vul ik de volgende informatie in:<br />-    E-mailadres  <br/>-    Username <br/>-    Wachtwoord  <br />-    Wachtwoord verificatie<br />Wanneer de gebruiker klikt op de "Registreer"-knop wordt gecontroleerd of alle velden ingevuld zijn. Daarna wordt gecontroleerd of beide ingevulde wachtwoorden identiek zijn en voldoen aan volgende regels:<br />Controleer vooraleer je het wachtwoord doorstuurt naar de backend dat het wachtwoord min. uit 6 karakters bestaat.<br />De ingevulde gegevens worden vervolgens verstuurd naar de backend. Indien de registratie succesvol is verlopen, wordt het login-scherm getoond zodat de gebruiker kan inloggen. Indien er een fout is opgetreden wordt de foutboodschap getoond. |
+| Script               | Als gebruiker die zich wenst te registreren vul ik de volgende informatie in:<br />-    E-mailadres  <br/>-    Username <br/>-    Wachtwoord  <br />-    Wachtwoord verificatie<br />Wanneer de gebruiker klikt op de "Registreer"-knop wordt gecontroleerd of alle velden ingevuld zijn. Daarna wordt gecontroleerd of beide ingevulde wachtwoorden identiek zijn.<br />Controleer vooraleer je het wachtwoord doorstuurt naar de backend dat het wachtwoord uit minstens 6 karakters bestaat.<br />De ingevulde gegevens worden vervolgens verstuurd naar de backend. Indien de registratie succesvol is verlopen, wordt het login-scherm getoond zodat de gebruiker kan inloggen. Indien er een fout is opgetreden wordt een foutboodschap getoond. |
 | Deadline             | week 3                                                       |
 | Acceptance  criteria | - Er wordt een foutboodschap getoond indien er gegevens ontbreken.<br />- Er wordt een foutboodschap getoond indien beide paswoorden niet overeenkomen.<br />- Er wordt een foutboodschap getoond indien het wachtwoord te kort is.<br />- Er wordt een foutboodschap getoond indien er een fout is opgetreden in de backend bij het registeren van de gebruiker.<br />- Het login-scherm wordt getoond indien de registratie van de gebruiker correct is verlopen. Het e-mailadres van de geregistreerde gebruiker is reeds ingevuld zodat hij enkel zijn wachtwoord moet invullen. |
 | Frontend pagina's    | register.html<br/>js/register.js                             |
@@ -48,9 +62,9 @@
 | Naam                | Als geregistreerde gebruiker kan ik inloggen in de spelomgeving. |
 | Screen              | Login screen                                                 |
 | Type                | Frontend (Backend is reeds volledig)                         |
-| Script              | Als geregistreerde gebruiker kan ik op de login pagina mijn e-mailadres en wachtwoord invullen. Wanneer ik op de "Inloggen"-knop druk worden mijn inloggegevens gecontroleerd door de backend. Indien de inloggegevens correct zijn word ik doorgestuurd naar de waitingroom pagina. |
+| Script              | Als geregistreerde gebruiker kan ik op de login pagina mijn e-mailadres en wachtwoord invullen. Wanneer ik op de "Inloggen"-knop druk worden mijn inloggegevens gecontroleerd door de backend. Indien de inloggegevens correct zijn word ik doorgestuurd naar de waitingroom pagina. De quizmaster wordt steeds doorgestuurd naar de quizmaster pagina. |
 | Deadline            | Week 3                                                       |
-| Acceptatie criteria | - Er wordt een foutmelding getoond indien er gegevens niet zijn ingevuld.<br />- Er wordt een foutmelding getoond indien de inloggegevens niet correct zijn.<br />- De waitingroom pagina wordt getoond indien de speler correct is ingelogd.<br/> - Wanneer de quizmaster met email *quizmaster@pxl.be* correct is ingelogd wordt de pagina quizmaster.html getoond. |
+| Acceptatie criteria | - Er wordt een foutmelding getoond indien er gegevens niet zijn ingevuld.<br />- Er wordt een foutmelding getoond indien de inloggegevens niet correct zijn.<br />- De waitingroom pagina wordt getoond indien een speler correct is ingelogd.<br/> - Wanneer de quizmaster met email *quizmaster@pxl.be* correct is ingelogd wordt de pagina quizmaster.html getoond. |
 | Frontend pagina's   | index.html<br/>js/login.js                                   |
 | Backend URL         | http://{host}:{port}/api/Authentication/token                |
 
@@ -76,7 +90,7 @@
 
 | Story ID            | 4                                                           |
 | :------------------ | :----------------------------------------------------------- |
-| Naam                | Als quizmaster kan ik een spel aanmaken voor twee spelers.   |
+| Naam                | Als quizmaster kan ik een spel aanmaken voor twee geregistreerde spelers.   |
 | Screen              | Quizmaster screen                                            |
 | Type                | Frontend en backend                                          |
 | Script              | Als quizmaster kan ik twee spelers selecteren uit de lijst van geregistreerde spelers waarna de knop "Start spel" enabled wordt. Wanneer op de knop "Start spel" wordt ingedrukt, dan wordt in de backend een nieuw Game aangemaakt voor de geselecteerde spelers en opgeslagen in de databank. Er worden 4 puzzels (StandardWordPuzzle) met woorden van 5 letters aangemaakt die tijdens het spel opgelost moeten. Dit zijn de standaardwaarden in de GameSettings. |
@@ -92,17 +106,17 @@
 - BallPitTests
   - [ ] \_01\_ShouldImplementIBallPit
 - CardNumberTests
-  - [ ] _01_ShouldHaveAConstructorThatAcceptsANumber
+  - [ ] \_01\_ShouldHaveAConstructorThatAcceptsANumber
 - LingoCardFactoryTests
-  - [ ] \ _01_ShouldImplementILingoCardFactory
-  - [ ] \_02_CreateNew_ShouldCreateACardWithValidNumbers
- - LingoCardTests
-  - [ ] \_01_ShouldImplementILingoCard
-  - [ ] \_02_Constructor_EvenNumbers_ShouldRandomlyFillCardWithEvenNumbers
-  - [ ] \_03_Constructor_OddNumbers_ShouldRandomlyFillCardWithOddNumbers
+  - [ ] \_01\_ShouldImplementILingoCardFactory
+  - [ ] \_02\_CreateNew\_ShouldCreateACardWithValidNumbers
+- LingoCardTests
+  - [ ] \_01\_ShouldImplementILingoCard
+  - [ ] \_02\_Constructor\_EvenNumbers\_ShouldRandomlyFillCardWithEvenNumbers
+  - [ ] \_03\_Constructor\_OddNumbers\_ShouldRandomlyFillCardWithOddNumbers
 - GameTests
   - [ ] \_01\_ShouldImplementIGame
-  - [ ] \_02\_Constructor_ShouldInitializeProperly
+  - [ ] \_02\_Constructor\_ShouldInitializeProperly
 - GameFactoryTests
   - [ ] \_01\_ShouldImplementIGameFactory
   - [ ] \_02\_CreateStandardGameForUsers\_ShouldCreateGameWith2HumanPlayers
@@ -111,10 +125,10 @@
   - [ ] \_02\_Type\_ShouldReturnStandardWordPuzzle
   - [ ] \_03\_Constructor\_ShouldGenerateAnId
   - [ ] \_04\_Constructor\_ShouldRevealTheFirstLetterOfTheSolution
-  - [ ] \_05\_Constructor_ShouldSetTheWordLength
+  - [ ] \_05\_Constructor\_ShouldSetTheWordLength
 - PuzzleFactoryTests
   - [ ] \_01\_ShouldImplementIPuzzleFactory
-  - [ ] \_02\_CreateStandardWordPuzzle_ShouldRandomlyPickAWordFromTheDictionaryAndCreateAStandardWordPuzzle
+  - [ ] \_02\_CreateStandardWordPuzzle\_ShouldRandomlyPickAWordFromTheDictionaryAndCreateAStandardWordPuzzle
 - PuzzleServiceTests
   - [ ] \_01\_CreateStandardWordPuzzle\_ShouldRetrieveAWordDictionaryAndUseItToCreateThePuzzle
 - GameServiceTests
@@ -151,7 +165,7 @@
 | Type                | Frontend en backend                                          |
 | Script              | Als speler open ik één van de voor mij aangemaakt vanuit de waiting room. Aan de hand van het gameId worden alle gegevens van het spel opgehaald uit de backend. De speler krijgt de reeds onthulde letters van het te raden woord te zien.|
 | Deadline            | Week 5                                                       |
-| Acceptatie criteria | - De speler kan ik de details van een spel openen.<br/> - Als speler zie ik de reeds onthulde letters.|
+| Acceptatie criteria | - De speler kan ik de details van een spel opvragen.<br/> - Als speler zie ik de reeds onthulde letters.|
 | Backend URL         | http://{host}:{port}/api/Game/{gameId}       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
@@ -165,41 +179,246 @@
 
 | Story ID            | 7                                                           |
 | :------------------ | :----------------------------------------------------------- |
-| Naam                | Als speler kan ik het woord raden als het mijn beurt is.   |
+| Naam                | Als speler krijg ik 5 pogingen om een woord te raden als het mijn beurt is.   |
 | Screen              | Game screen                                            |
 | Type                | Frontend en backend                                          |
-| Script              | Als speler zie ik duidelijk of het mijn beurt is om het woord te raden. Ik kan een woord intypen en het versturen naar de backend voor controle.  Dan is ik één van de voor mij aangemaakt vanuit de waiting room. Aan de hand van het gameId worden alle gegevens van het spel opgehaald uit de backend. De speler krijgt de reeds onthulde letters van het te raden woord te zien.|
-| Deadline            | Week 5                                                       |
-| Acceptatie criteria | - Als het mijn beurt is kan ik een een antwoord intypen en doorsturen.<br/> - Als speler zie ik de reeds onthulde letters.|
+| Script              | Als speler zie ik duidelijk of het mijn beurt is om een woord te raden. Ik kan een woord intypen en het versturen naar de backend voor controle. Indien het woord niet correct is, krijg ik een nieuwe poging om te raden. Ik krijg maximaal 5 pogingen om het woord te raden. Voor iedere gok die ik waag wordt er aangegeven welke letters correct zijn en op de juiste plaats staan én welke letters voorkomen in het te raden woord. |
+| Deadline            | Week 5          |
+| Acceptatie criteria | - Als het mijn beurt is kan ik een antwoord intypen en doorsturen.<br/> - Als speler zie ik duidelijk welke letters correct zijn en op de juiste plaats staan.<br/> - Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> - Als speler krijg ik maximaal 5 pogingen om het woord te raden.|
 | Backend URL         | http://{host}:{port}/api/Game/{gameId}/submit-answer       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
 - WordGuessTests
-     _01_Constructor_WordAndSolutionHaveDifferentLengths_ShouldThrowArgumentException
-     _02_Constructor_ShouldSetWordPropertyCorrectly
-     _03_Constructor_BasicCases_ShouldSetLetterMatchesCorrectly
-     _04_Constructor_DuplicateLetterCases_ShouldSetLetterMatchesCorrectly
-
+  - [ ] \_01\_Constructor\_WordAndSolutionHaveDifferentLengths\_ShouldThrowArgumentException
+  - [ ] \_02\_Constructor\_ShouldSetWordPropertyCorrectly
+  - [ ] \_03\_Constructor\_BasicCases\_ShouldSetLetterMatchesCorrectly
+  - [ ] \_04\_Constructor\_DuplicateLetterCases\_ShouldSetLetterMatchesCorrectly
 - GameServiceTests
   - [ ] \_03\_SubmitAnswer\_ShouldRetrieveTheGameAndSubmitTheAnswerOnIt
 - GameTests
-  - [ ] _03_SubmitAnswer_ItsNotThePlayersTurn_ShouldThrowApplicationException
-     _04_SubmitAnswer_PuzzleIsFinished_ShouldThrowApplicationException
-     _05_SubmitAnswer_ValidSubmission_ShouldKeepTurn
-     _06_SubmitAnswer_SubmissionCausesLosingTurn_ShouldRevealAPartOfThePuzzleAndGiveTurnToOpponent
-     _07_SubmitAnswer_SubmissionCausesPuzzleToFinish_ShouldRewardPlayerForSolvingThePuzzle
+  - [ ] \_03\_SubmitAnswer\_ItsNotThePlayersTurn\_ShouldThrowApplicationException
+  - [ ] \_04\_SubmitAnswer\_PuzzleIsFinished\_ShouldThrowApplicationException
+  - [ ] \_05\_SubmitAnswer\_ValidSubmission\_ShouldKeepTurn
+- StandardWordPuzzleTest
+  - [ ] \_09\_SubmitAnswer\_IncorrectExistingWord\_ShouldRegisterAGuessAndIndicateThatTheTurnIsNotLost
+  - [ ] \_10\_SubmitAnswer\_AnswerInLowerCase\_ShouldConvertAnswerToUpperCase
+  - [ ] \_11\_SubmitAnswer\_LengthOfAnswerIsNotTheSameAsLengthOfSolution\_ShouldNotRegisterAGuessAndIndicateThatTheTurnIsLost
+  - [ ] \_12\_SubmitAnswer\_WordNotInDictionary\_ShouldNotRegisterAGuessAndIndicateThatTheTurnIsLost
+  - [ ] \_13\_SubmitAnswer\_Already4GuessesMade\_AnswerIsAnIncorrectExistingWord\_ShouldRegisterAFifthGuessAndIndicateThatTheTurnIsLost
+  - [ ] \_14\_SubmitAnswer\_Already5GuessesMadeByOpponent\_AnswerIsAnIncorrectExistingWord\_ShouldRegisterASixthGuessAndKeepTheTurn
+  - [ ] \_15\_SubmitAnswer\_ShouldRevealTheCorrectlyPositionedLetters
+  - [ ] \_16\_IsFinished\_WordNotGuessedYetAndLessThan6GuessesMade\_ShouldReturnFalse
+  - [ ] \_17\_IsFinished\_WordWasGuessed\_ShouldReturnTrue
+  - [ ] \_18\_IsFinished\_WordNotGuessedYetBut6GuessesMade\_ShouldReturnTrue
+
+
+### <a name="story8">User story 8</a>
+
+#### Beschrijving
+
+| Story ID            | 8                                                           |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler krijg ik een beloning voor het oplossen van een woordpuzzel.  |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              | Als speler slaag ik erin om het woord binnen 5 pogingen te raden. Hierdoor scoor ik 25 punten. Op elk moment tijdens het spelen van het spel is mijn score zichtbaar. |
+| Deadline            | Week 5                                                      |
+| Acceptatie criteria | - Als speler krijg ik 25 punten om binnen 5 pogingen het woord te raden.<br/> - Mijn huidige score is zichtbaar. |
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}/submit-answer<br/>http://{host}:{port}/api/Game/{gameId}   |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+- GameTests
+  - [ ] \_07\_SubmitAnswer\_SubmissionCausesPuzzleToFinish\_ShouldRewardPlayerForSolvingThePuzzle
+- PlayerTests
+  - [ ] \_01\_ShouldImplementIPlayer
+  - [ ] \_02\_Constructor\_ShouldInitializeProperly
+  - [ ] \_03\_RewardForSolvingPuzzle\_PuzzleIsFinishedButScoreEqualToZero\_ShouldDoNothing
+  - [ ] \_04\_RewardForSolvingPuzzle\_PuzzleIsNotFinished\_ShouldThrowInvalidOperationException
+- StandardWordPuzzleTests
+  - [ ] \_06\_Score\_NotAllLettersAreRevealed\_ShouldReturnZero
+  - [ ] \_07\_Score\_AllLettersAreRevealed\_ShouldReturn25
+ 
+### <a name="story9">User story 9</a>
+
+#### Beschrijving
+
+| Story ID            | 9                                                          |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler krijg ik de beurt en een extra letter als mijn tegenstander een woordpuzzel niet heeft opgelost.  |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              | Als mijn tegenstander binnen 5 pogingen het woord niet heeft geraden, is het mijn beurt om te raden. Ik krijg een extra letter te zien, met name de eerste letter die nog niet onthuld is. Als er slechts één letter ontbreekt, wordt er geen extra letter onthuld. Ik krijg maar 1 poging om het woord te raden. |
+| Deadline            | Week 5                                                      |
+| Acceptatie criteria | - Het is mijn beurt als mijn tegenstander het woord niet in 5 pogingen heeft geraden.<br/> - Er worden geen extra letters onthuld als er nog 1 letter geraden ontbreekt. <br/> - Er wordt een extra letter onthuld als er 2 of meer letters geraden moeten worden. <br/> - Ik krijg 1 poging om het woord te raden. Raad ik het woord, dan krijg ik 25 punten en blijf ik aan de beurt. Raad ik het woord niet, dan gaat de beurt naar mijn tegenstander.|
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}/submit-answer<br/>http://{host}:{port}/api/Game/{gameId}   |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+- GameTests
+  - [ ] \_06\_SubmitAnswer\_SubmissionCausesLosingTurn\_ShouldRevealAPartOfThePuzzleAndGiveTurnToOpponent
+- StandardWordPuzzleTests
+  - [ ] \_19\_RevealPart\_ShouldRevealTheFirstLetterThatIsNotRevealedYet
+  - [ ] \_20\_RevealPart\_OnlyOneLetterNotRevealed\_ShouldDoNothing
+
+
+### <a name="story10">User story 10</a>
+
+#### Beschrijving
+
+| Story ID            | 10                                                      |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler zie ik mijn kaart met nummers.  |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              | Als speler zie ik mijn kaart met nummers. De kaart heeft een grootte van 5 x 5. Wanneer een kaart wordt aangemaakt met even of oneven nummers worden er ook 8 nummer reeds weggestreept. Deze weggestreepte nummers mogen geen Lingo vormen (volledige rij, kolom of diagonaal weggestreept). De weggestreepte nummers worden duidelijk weergegeven. |
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - Als speler kan ik mijn kaart met nummer raadplegen.<br/>- Als speler zie ik duidelijk welke nummers reeds zijn weggestreept.|
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}       |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+- LingoCardTests
+  - [ ] \_08\_Constructor\_ShouldRandomlyCrossOut8Numbers
+
+
+### <a name="story11">User story 11</a>
+
+#### Beschrijving
+
+| Story ID            | 11                                                           |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler die een woordpuzzel correct oplost, mag ik twee ballen rapen uit de ballenbak.  |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              | Wanneer ik een woordpuzzel correct heb opgelost, krijg ik 2 pogingen om ballen te rapen uit mijn ballenbak. Mijn ballenbak bevat blauwe ballen met alle niet-doorkruiste nummers die op mijn kaart staan en 3 rode ballen. Wanneer ik een blauwe bal raap, wordt het nummer van de bal weggestreept op mijn kaart. Mijn geraapte bal wordt duidelijk weergegeven. |
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - Als het mijn beurt is kan ik een een oplossing intypen en doorsturen.<br/> - Als speler zie ik de duidelijk welke letters correct zijn en op de juiste plaats staan.<br/>
+- Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> 
+- Als speler krijg ik maximaal 5 pogingen om het woord te raden.|
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}/grab-ball       |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+
+- BallTests
+  - [ ] \_01_ShouldHaveAConstructorThatAcceptsATypeAndAValue
+  - [ ] \_02_ValueAndType_ShouldBeReadOnly
+- BallPitTests
+  - [ ]\ _02_Constructor_ShouldInitializeAPrivateFieldThatCanContainTheBalls
+  - [ ] \_03_FillForLingoCard_NoRedOrBlueBallsInThePit_ShouldAdd3RedBalls
+  - [ ] \_04_FillForLingoCard_NoRedOrBlueBallsInThePit_ShouldAddABlueBallForEachNonCrossOutNumber
+  - [ ] \_05_GrabBall_ShouldRandomlyPickABall
+  - [ ] \_06_GrabBall_RedBall_ShouldBeReturnedToThePit
+  - [ ] \_07_FillForLingoCard_AlreadySomeBallsInThePit_ShouldRemoveRedAndBlueBallsBeforeFillingThePit
+- LingoCardTests 
+  - [ ] \_09\_CrossOutNumber\_NumberIsOnCard_ShouldCrossOutTheNumber
+  - [ ] \_10\_CrossOutNumber\_NumberIsNotOnCard_ShouldDoNothing
+- PlayerTests
+  - [ ] \_02\_Constructor\_ShouldInitializeProperly
+  - [ ] \_05\_Scenario\_PlayerSolvesAPuzzles\_Grabs2BlueBalls_AndSolvesAnotherPuzzle 
+- GameServiceTests
+  - [ ] \_04\_GrabBallFromBallPit\_ShouldRetrieveTheGameAndGrabABall 
+- GameTests
+  - [ ] \_08\_GrabBallFromBallPit\_ItsNotThePlayersTurn\_ShouldThrowApplicationException
+  - [ ] \_09\_GrabBallFromBallPit\_PlayerIsNotAllowedToGrabABall\_ShouldThrowApplicationException
+  - [ ] \_10\_GrabBallFromBallPit\_FirstBallOf2IsBlue\_ShouldReturnGrabbedBall
+  - [ ] \_11\_GrabBallFromBallPit\_SecondBallOf2IsBlue\_ShouldMoveGameToNextPuzzle
+  - [ ] \_12\_GrabBallFromBallPit\_RedBall\_ShouldGiveTurnToOpponentAndMoveGameToNextPuzzle
+
+
+### <a name="story9">User story 10</a>
+
+#### Beschrijving
+
+| Story ID            | 8                                                           |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler die een rode bal met nummer raapt, verlies ik mijn beurt aan mijn tegenstander. |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              |  |
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - Als het mijn beurt is kan ik een een oplossing intypen en doorsturen.<br/> - Als speler zie ik de duidelijk welke letters correct zijn en op de juiste plaats staan.<br/>
+- Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> 
+- Als speler krijg ik maximaal 5 pogingen om het woord te raden.|
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}/grab-ball       |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+- LingoCardTests
+  - [ ]  
+
+### <a name="story9">User story 10</a>
+
+#### Beschrijving
+
+| Story ID            | 8                                                           |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler die lingo heeft op zijn kaart, win ik 100 punten. |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              |  |
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - Als het mijn beurt is kan ik een een oplossing intypen en doorsturen.<br/> - Als speler zie ik de duidelijk welke letters correct zijn en op de juiste plaats staan.<br/>
+- Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> 
+- Als speler krijg ik maximaal 5 pogingen om het woord te raden.|
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}/grab-ball       |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+- LingoCardTests
+  - [ ]  
+  
+  ### <a name="story9">User story 10</a>
+
+#### Beschrijving
+
+| Story ID            | 8                                                           |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler die een rode bal raapt, verlies ik mijn beurt aan de andere speler. |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              |  |
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - Als het mijn beurt is kan ik een een oplossing intypen en doorsturen.<br/> - Als speler zie ik de duidelijk welke letters correct zijn en op de juiste plaats staan.<br/>
+- Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> 
+- Als speler krijg ik maximaal 5 pogingen om het woord te raden.|
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}/grab-ball       |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+- PlayerTests
+  - [ ]  _07_Scenario_PlayerSolvesAPuzzles_GrabsARedBall
+
+
+
+  
+    ### <a name="story9">User story 10</a>
+
+#### Beschrijving
+
+| Story ID            | 8                                                           |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als speler krijg ik informatie als het spel is afgelopen. |
+| Screen              | Game screen                                            |
+| Type                | Frontend en backend                                          |
+| Script              | Het spel is afgelopen als het vooropgestelde aantal woordspelletjes (default 4) is gespeeld en de spelers geen ballen meer mogen rapen uit hun ballenbak. Zodra het spel is afgelopen krijgen beide spelers hun eindscore en de eindscore van hun tegenstander te zien. De spelers zien duidelijk wie de winnaar is van het spel. |
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - Zodra het spel is afgelopen krijgen de spelers hun eindscore te zien.<br/> - De speler die gewonnen heeft krijgt een duidelijke melding dat hij de winnaar is.<br/> - De speler die het spel verloren heeft, krijgt een duidelijke melding dat hij de verliezer is.<br/>- Een knop wordt beschikbaar waarmee de speler kan terugkeren naar de wachtruimte (waitingroom). Verder is er geen interactie meer mogelijk in de spelpagina.|
+| Backend URL         | http://{host}:{port}/api/Game/{gameId}       |
+| Frontend pagina's   | game.html<br/>js/game.js                   |
+
+#### Backend testen
+- LingoCardTests
+ 
+- GameTests
+  - [ ] _13_Finished_LastPuzzleIsFinishedAndNoneOfThePlayersCanGrabABall_ShouldReturnTrue
+
+  
 
 
 
 - StandardWordPuzzleTest
-  - [ ]      _09_SubmitAnswer_IncorrectExistingWord_ShouldRegisterAGuessAndIndicateThatTheTurnIsNotLost
-     _10_SubmitAnswer_AnswerInLowerCase_ShouldConvertAnswerToUpperCase
-     _11_SubmitAnswer_LengthOfAnswerIsNotTheSameAsLengthOfSolution_ShouldNotRegisterAGuessAndIndicateThatTheTurnIsLost
-     _12_SubmitAnswer_WordNotInDictionary_ShouldNotRegisterAGuessAndIndicateThatTheTurnIsLost
-     _13_SubmitAnswer_Already4GuessesMade_AnswerIsAnIncorrectExistingWord_ShouldRegisterAFifthGuessAndIndicateThatTheTurnIsLost
-     _14_SubmitAnswer_Already5GuessesMadeByOpponent_AnswerIsAnIncorrectExistingWord_ShouldRegisterASixthGuessAndKeepTheTurn
-     _15_SubmitAnswer_ShouldRevealTheCorrectlyPositionedLetters
-
-
-
+  - [ ] \_19_RevealPart_ShouldRevealTheFirstLetterThatIsNotRevealedYet
+     _20_RevealPart_OnlyOneLetterNotRevealed_ShouldDoNothing
