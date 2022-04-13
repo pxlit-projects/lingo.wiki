@@ -16,7 +16,7 @@
 | [Story 9](#story9) | Als speler krijg ik de beurt en een extra letter als mijn tegenstander een woordpuzzel niet heeft opgelost. |                    |                                                              |
 | [Story 10](#story10) |  Als speler zie ik mijn kaart met nummers.                                                              |
 | [Story 11](#story11) |  Als speler die een woordpuzzel correct oplost, mag ik twee ballen rapen uit de ballenbak.                                                            |
-|                    |                                                              |
+| [Story 12](#story12) | Als speler die een rode bal raapt, verlies ik mijn beurt aan mijn tegenstander.                                                             |
 |                    |                                                              |
 |                    |                                                              |
 
@@ -292,32 +292,30 @@
 | Naam                | Als speler die een woordpuzzel correct oplost, mag ik twee ballen rapen uit de ballenbak.  |
 | Screen              | Game screen                                            |
 | Type                | Frontend en backend                                          |
-| Script              | Wanneer ik een woordpuzzel correct heb opgelost, krijg ik 2 pogingen om ballen te rapen uit mijn ballenbak. Mijn ballenbak bevat blauwe ballen met alle niet-doorkruiste nummers die op mijn kaart staan en 3 rode ballen. Wanneer ik een blauwe bal raap, wordt het nummer van de bal weggestreept op mijn kaart. Mijn geraapte bal wordt duidelijk weergegeven. |
+| Script              | Wanneer ik een woordpuzzel correct heb opgelost, krijg ik 2 kansen om een bal te rapen uit mijn ballenbak. Mijn ballenbak bevat blauwe ballen met alle niet-doorkruiste nummers die op mijn kaart staan en 3 rode ballen. Wanneer ik een blauwe bal raap, wordt het nummer van de geraapte bal weggestreept op mijn kaart.  |
 | Deadline            | Week 5                                                       |
-| Acceptatie criteria | - Als het mijn beurt is kan ik een een oplossing intypen en doorsturen.<br/> - Als speler zie ik de duidelijk welke letters correct zijn en op de juiste plaats staan.<br/>
-- Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> 
-- Als speler krijg ik maximaal 5 pogingen om het woord te raden.|
+| Acceptatie criteria | - Als ik een woordpuzzel correct heb opgelost, krijg ik 2 kansen om een bal te rapen uit mijn ballenbak.<br/> - Als ik een bal raap, krijg ik duidelijk te zien welke bal ik heb genomen.<br/> - Het nummer dat op de blauwe bal staat, wordt weggestreept van mijn kaart.|
 | Backend URL         | http://{host}:{port}/api/Game/{gameId}/grab-ball       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
 
 - BallTests
-  - [ ] \_01_ShouldHaveAConstructorThatAcceptsATypeAndAValue
-  - [ ] \_02_ValueAndType_ShouldBeReadOnly
+  - [ ] \_01\_ShouldHaveAConstructorThatAcceptsATypeAndAValue
+  - [ ] \_02\_ValueAndType\_ShouldBeReadOnly
 - BallPitTests
-  - [ ]\ _02_Constructor_ShouldInitializeAPrivateFieldThatCanContainTheBalls
-  - [ ] \_03_FillForLingoCard_NoRedOrBlueBallsInThePit_ShouldAdd3RedBalls
-  - [ ] \_04_FillForLingoCard_NoRedOrBlueBallsInThePit_ShouldAddABlueBallForEachNonCrossOutNumber
-  - [ ] \_05_GrabBall_ShouldRandomlyPickABall
-  - [ ] \_06_GrabBall_RedBall_ShouldBeReturnedToThePit
-  - [ ] \_07_FillForLingoCard_AlreadySomeBallsInThePit_ShouldRemoveRedAndBlueBallsBeforeFillingThePit
+  - [ ] \_02\_Constructor\_ShouldInitializeAPrivateFieldThatCanContainTheBalls
+  - [ ] \_03\_FillForLingoCard\_NoRedOrBlueBallsInThePit_ShouldAdd3RedBalls
+  - [ ] \_04\_FillForLingoCard\_NoRedOrBlueBallsInThePit\_ShouldAddABlueBallForEachNonCrossOutNumber
+  - [ ] \_05\_GrabBall\_ShouldRandomlyPickABall
+  - [ ] \_06\_GrabBall\_RedBall\_ShouldBeReturnedToThePit
+  - [ ] \_07\_FillForLingoCard\_AlreadySomeBallsInThePit\_ShouldRemoveRedAndBlueBallsBeforeFillingThePit
 - LingoCardTests 
-  - [ ] \_09\_CrossOutNumber\_NumberIsOnCard_ShouldCrossOutTheNumber
-  - [ ] \_10\_CrossOutNumber\_NumberIsNotOnCard_ShouldDoNothing
+  - [ ] \_09\_CrossOutNumber\_NumberIsOnCard\_ShouldCrossOutTheNumber
+  - [ ] \_10\_CrossOutNumber\_NumberIsNotOnCard\_ShouldDoNothing
 - PlayerTests
   - [ ] \_02\_Constructor\_ShouldInitializeProperly
-  - [ ] \_05\_Scenario\_PlayerSolvesAPuzzles\_Grabs2BlueBalls_AndSolvesAnotherPuzzle 
+  - [ ] \_05\_Scenario\_PlayerSolvesAPuzzles\_Grabs2BlueBalls\_AndSolvesAnotherPuzzle 
 - GameServiceTests
   - [ ] \_04\_GrabBallFromBallPit\_ShouldRetrieveTheGameAndGrabABall 
 - GameTests
@@ -328,28 +326,26 @@
   - [ ] \_12\_GrabBallFromBallPit\_RedBall\_ShouldGiveTurnToOpponentAndMoveGameToNextPuzzle
 
 
-### <a name="story9">User story 10</a>
+### <a name="story12">User story 12</a>
 
 #### Beschrijving
 
-| Story ID            | 8                                                           |
+| Story ID            | 12                                                           |
 | :------------------ | :----------------------------------------------------------- |
-| Naam                | Als speler die een rode bal met nummer raapt, verlies ik mijn beurt aan mijn tegenstander. |
+| Naam                | Als speler die een rode bal raapt, verlies ik mijn beurt aan mijn tegenstander. |
 | Screen              | Game screen                                            |
 | Type                | Frontend en backend                                          |
-| Script              |  |
-| Deadline            | Week 5                                                       |
-| Acceptatie criteria | - Als het mijn beurt is kan ik een een oplossing intypen en doorsturen.<br/> - Als speler zie ik de duidelijk welke letters correct zijn en op de juiste plaats staan.<br/>
-- Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> 
-- Als speler krijg ik maximaal 5 pogingen om het woord te raden.|
+| Script              | Als speler mag ik 2 ballen rapen uit mijn ballenbak wanneer ik een woordspel correct heb opgelost. Wanneeer ik een rode bal neem uit de ballenbak, dan mag ik geen ballen meer nemen uit de ballenbak en gaat de beurt naar mijn tegenstander. |
+| Deadline            | Week 7                                                     |
+| Acceptatie criteria | - Als ik een rode bal neem uit de ballenbak, gaat de beurt naar mijn tegenstander.<br/> - Als ik een rode bal neem uit de ballenbak, verlies ik mijn resterende kansen om een bal te rapen uit de ballenbak.|
 | Backend URL         | http://{host}:{port}/api/Game/{gameId}/grab-ball       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
-- LingoCardTests
-  - [ ]  
+- PlayerTests
+  - [ ] \_07\_Scenario\_PlayerSolvesAPuzzles\_GrabsARedBall 
 
-### <a name="story9">User story 10</a>
+### <a name="story13">User story 13</a>
 
 #### Beschrijving
 
@@ -358,28 +354,7 @@
 | Naam                | Als speler die lingo heeft op zijn kaart, win ik 100 punten. |
 | Screen              | Game screen                                            |
 | Type                | Frontend en backend                                          |
-| Script              |  |
-| Deadline            | Week 5                                                       |
-| Acceptatie criteria | - Als het mijn beurt is kan ik een een oplossing intypen en doorsturen.<br/> - Als speler zie ik de duidelijk welke letters correct zijn en op de juiste plaats staan.<br/>
-- Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> 
-- Als speler krijg ik maximaal 5 pogingen om het woord te raden.|
-| Backend URL         | http://{host}:{port}/api/Game/{gameId}/grab-ball       |
-| Frontend pagina's   | game.html<br/>js/game.js                   |
-
-#### Backend testen
-- LingoCardTests
-  - [ ]  
-  
-  ### <a name="story9">User story 10</a>
-
-#### Beschrijving
-
-| Story ID            | 8                                                           |
-| :------------------ | :----------------------------------------------------------- |
-| Naam                | Als speler die een rode bal raapt, verlies ik mijn beurt aan de andere speler. |
-| Screen              | Game screen                                            |
-| Type                | Frontend en backend                                          |
-| Script              |  |
+| Script              | Als speler die een bal mag rapen, kan ik met het rapen van een blauwe bal lingo scoren. Lingo betekent dat alle 5 de nummers op een rij, kolom of diagonaal zijn doorstreept. Wanneer ik lingo scoor krijg ik 100 punten. Vervolgens wordt er een nieuwe kaart aangemaakt waarop weer 8 cijfers worden doorstreept. De 8 doorstreepte cijfers mogen geen lingo geven. |
 | Deadline            | Week 5                                                       |
 | Acceptatie criteria | - Als het mijn beurt is kan ik een een oplossing intypen en doorsturen.<br/> - Als speler zie ik de duidelijk welke letters correct zijn en op de juiste plaats staan.<br/>
 - Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> 
@@ -389,12 +364,15 @@
 
 #### Backend testen
 - PlayerTests
-  - [ ]  _07_Scenario_PlayerSolvesAPuzzles_GrabsARedBall
+  -  \_06\_Scenario\_PlayerSolvesAPuzzles\_GrabsABlueBallThatCreatesALingo
+- LingoCardTests
+  - [ ] \_04\_HasLingo\_VerticalLingo\_ShouldReturnTrue
+  - [ ] \_05\_HasLingo\_HorizontalLingo\_ShouldReturnTrue
+  - [ ] \_06\_HasLingo\_DiagonalLingo\_ShouldReturnTrue
+  - [ ] \_07\_HasLingo\_NoLingoPresent\_ShouldReturnFalse
+ 
 
-
-
-  
-    ### <a name="story9">User story 10</a>
+### <a name="story14">User story 14</a>
 
 #### Beschrijving
 
@@ -410,15 +388,6 @@
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
-- LingoCardTests
- 
 - GameTests
-  - [ ] _13_Finished_LastPuzzleIsFinishedAndNoneOfThePlayersCanGrabABall_ShouldReturnTrue
+  - [ ] \_13\_Finished\_LastPuzzleIsFinishedAndNoneOfThePlayersCanGrabABall\_ShouldReturnTrue
 
-  
-
-
-
-- StandardWordPuzzleTest
-  - [ ] \_19_RevealPart_ShouldRevealTheFirstLetterThatIsNotRevealedYet
-     _20_RevealPart_OnlyOneLetterNotRevealed_ShouldDoNothing
