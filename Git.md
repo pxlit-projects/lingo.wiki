@@ -72,9 +72,6 @@ Doorloop de volgende stappen **vooraleer je aan het project begint te programmer
          * Fetch: https://github.com/pxlit-projects/lingo.git
          * Push: https://github.com/pxlit-projects/lingo.git   
      * Klik op *Save*
-
-Als de _upstream_ repository geconfigureerd is, dan kan je de nieuwe commits van de upstream repository binnen halen en mergen als volgt: 
-
 * Open een command prompt en ga naar de folder waarin je lokale clone van de repository staat (Via het menu bovenaan kan je een command prompt openen die onmiddelijk naar de juiste folder wijst: *Git -> Open in Command Prompt*).
     * Type het commando **_git pull upstream main --allow-unrelated-histories_**. Dit commando haalt de commits van de lectoren binnen en probeert deze te mergen met jouw laatste commit.
     * Type het commando **_git push origin main_**. Dit commando zal de wijzigingen pushen naar de online repository van je team (origin).
