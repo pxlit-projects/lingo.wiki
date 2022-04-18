@@ -13,12 +13,12 @@
 | [Story 6](#story6) | Als speler kan ik één van de voor mij aangemaakte spellen openen.  |
 | [Story 7](#story7) | Als speler krijg ik 5 pogingen om een woord te raden als het mijn beurt is.        |
 | [Story 8](#story8) | Als speler krijg ik een beloning voor het oplossen van een woordpuzzel.   |
-| [Story 9](#story9) | Als speler krijg ik de beurt en een extra letter als mijn tegenstander een woordpuzzel niet heeft opgelost. |                    |                                                              |
-| [Story 10](#story10) |  Als speler zie ik mijn kaart met nummers.                                                              |
-| [Story 11](#story11) |  Als speler die een woordpuzzel correct oplost, mag ik twee ballen rapen uit de ballenbak.                                                            |
-| [Story 12](#story12) | Als speler die een rode bal raapt, verlies ik mijn beurt aan mijn tegenstander.                                                             |
-|                    |                                                              |
-|                    |                                                              |
+| [Story 9](#story9) | Als speler krijg ik de beurt en een extra letter als mijn tegenstander een woordpuzzel niet heeft opgelost. | 
+| [Story 10](#story10) |  Als speler zie ik mijn kaart met nummers.                                 |
+| [Story 11](#story11) |  Als speler die een woordpuzzel correct oplost, mag ik twee ballen rapen uit de ballenbak.       |
+| [Story 12](#story12) | Als speler die een rode bal raapt, verlies ik mijn beurt aan mijn tegenstander.         |
+|  [Story 13](#story13)| Als speler die lingo heeft op zijn kaart, win ik 100 punten.                                       |
+|  [Story 14](#story14)| Als speler krijg ik informatie als het spel is afgelopen.                              |
 
 
 ## User story details
@@ -349,7 +349,7 @@
 
 #### Beschrijving
 
-| Story ID            | 8                                                           |
+| Story ID            | 13                                                          |
 | :------------------ | :----------------------------------------------------------- |
 | Naam                | Als speler die lingo heeft op zijn kaart, win ik 100 punten. |
 | Screen              | Game screen                                            |
@@ -376,13 +376,13 @@
 
 #### Beschrijving
 
-| Story ID            | 8                                                           |
+| Story ID            | 14                                                           |
 | :------------------ | :----------------------------------------------------------- |
 | Naam                | Als speler krijg ik informatie als het spel is afgelopen. |
 | Screen              | Game screen                                            |
 | Type                | Frontend en backend                                          |
 | Script              | Het spel is afgelopen als het vooropgestelde aantal woordspelletjes (default 4) is gespeeld en de spelers geen ballen meer mogen rapen uit hun ballenbak. Zodra het spel is afgelopen krijgen beide spelers hun eindscore en de eindscore van hun tegenstander te zien. De spelers zien duidelijk wie de winnaar is van het spel. |
-| Deadline            | Week 5                                                       |
+| Deadline            | Week 7                                                       |
 | Acceptatie criteria | - Zodra het spel is afgelopen krijgen de spelers hun eindscore te zien.<br/> - De speler die gewonnen heeft krijgt een duidelijke melding dat hij de winnaar is.<br/> - De speler die het spel verloren heeft, krijgt een duidelijke melding dat hij de verliezer is.<br/>- Een knop wordt beschikbaar waarmee de speler kan terugkeren naar de wachtruimte (waitingroom). Verder is er geen interactie meer mogelijk in de spelpagina.|
 | Backend URL         | http://{host}:{port}/api/Game/{gameId}       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
