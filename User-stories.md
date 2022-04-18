@@ -34,7 +34,7 @@
 | Type                 | Frontend                       |
 | Script               | Als gebruiker kan ik navigeren naar de team-pagina waar alle ontwikkelaars van het team worden voorgesteld. Van ieder teamlid staat een foto met naam op de pagina. |
 | Deadline             | week 3                                                       |
-| Acceptance  criteria | - Vanaf het hoofdscherm (index.hmtml) kan ik navigeren naar de team pagina.<br/>- Een foto met naam van alle teamleden is aanwezig op de pagina team.html.<br /> |
+| Acceptance  criteria | - Vanaf het hoofdscherm (index.html) kan ik navigeren naar de team pagina.<br/>- Een foto met naam van alle teamleden is aanwezig op de pagina team.html.<br /> |
 | Frontend pagina's    | team.html<br/>      |
 
 ### <a name="story1">User story 1</a>
@@ -62,9 +62,9 @@
 | Naam                | Als geregistreerde gebruiker kan ik inloggen in de spelomgeving. |
 | Screen              | Login screen                                                 |
 | Type                | Frontend (Backend is reeds volledig)                         |
-| Script              | Als geregistreerde gebruiker kan ik op de login pagina mijn e-mailadres en wachtwoord invullen. Wanneer ik op de "Inloggen"-knop druk worden mijn inloggegevens gecontroleerd door de backend. Indien de inloggegevens correct zijn word ik doorgestuurd naar de waitingroom pagina. De quizmaster wordt steeds doorgestuurd naar de quizmaster pagina. |
+| Script              | Als geregistreerde gebruiker kan ik op de login pagina mijn e-mailadres en wachtwoord invullen. Wanneer ik op de "Inloggen"-knop druk worden mijn inloggegevens gecontroleerd door de backend. Indien de inloggegevens correct zijn word ik doorgestuurd naar de waiting room pagina. De quizmaster wordt steeds doorgestuurd naar de quizmaster pagina. |
 | Deadline            | Week 3                                                       |
-| Acceptatie criteria | - Er wordt een foutmelding getoond indien er gegevens niet zijn ingevuld.<br />- Er wordt een foutmelding getoond indien de inloggegevens niet correct zijn.<br />- De waitingroom pagina wordt getoond indien een speler correct is ingelogd.<br/> - Wanneer de quizmaster met email *quizmaster@pxl.be* correct is ingelogd wordt de pagina quizmaster.html getoond. |
+| Acceptatie criteria | - Er wordt een foutmelding getoond indien er gegevens niet zijn ingevuld.<br />- Er wordt een foutmelding getoond indien de inloggegevens niet correct zijn.<br />- De waiting room pagina wordt getoond indien een speler correct is ingelogd.<br/> - Wanneer de quizmaster met email *quizmaster@pxl.be* correct is ingelogd wordt de pagina quizmaster.html getoond. |
 | Frontend pagina's   | index.html<br/>js/login.js                                   |
 | Backend URL         | http://{host}:{port}/api/Authentication/token                |
 
@@ -335,7 +335,7 @@
 | Naam                | Als speler die een rode bal raapt, verlies ik mijn beurt aan mijn tegenstander. |
 | Screen              | Game screen                                            |
 | Type                | Frontend en backend                                          |
-| Script              | Als speler mag ik 2 ballen rapen uit mijn ballenbak wanneer ik een woordspel correct heb opgelost. Wanneeer ik een rode bal neem uit de ballenbak, dan mag ik geen ballen meer nemen uit de ballenbak en gaat de beurt naar mijn tegenstander. |
+| Script              | Als speler mag ik 2 ballen rapen uit mijn ballenbak wanneer ik een woordspel correct heb opgelost. Wanneer ik een rode bal neem uit de ballenbak, dan mag ik geen ballen meer nemen uit de ballenbak en gaat de beurt naar mijn tegenstander. |
 | Deadline            | Week 7                                                     |
 | Acceptatie criteria | - Als ik een rode bal neem uit de ballenbak, gaat de beurt naar mijn tegenstander.<br/> - Als ik een rode bal neem uit de ballenbak, verlies ik mijn resterende kansen om een bal te rapen uit de ballenbak.|
 | Backend URL         | http://{host}:{port}/api/Game/{gameId}/grab-ball       |
@@ -383,7 +383,7 @@
 | Type                | Frontend en backend                                          |
 | Script              | Het spel is afgelopen als het vooropgestelde aantal woordspelletjes (default 4) is gespeeld en de spelers geen ballen meer mogen rapen uit hun ballenbak. Zodra het spel is afgelopen krijgen beide spelers hun eindscore en de eindscore van hun tegenstander te zien. De spelers zien duidelijk wie de winnaar is van het spel. |
 | Deadline            | Week 7                                                       |
-| Acceptatie criteria | - Zodra het spel is afgelopen krijgen de spelers hun eindscore te zien.<br/> - De speler die gewonnen heeft krijgt een duidelijke melding dat hij de winnaar is.<br/> - De speler die het spel verloren heeft, krijgt een duidelijke melding dat hij de verliezer is.<br/>- Een knop wordt beschikbaar waarmee de speler kan terugkeren naar de wachtruimte (waitingroom). Verder is er geen interactie meer mogelijk in de spelpagina.|
+| Acceptatie criteria | - Zodra het spel is afgelopen krijgen de spelers hun eindscore te zien.<br/> - De speler die gewonnen heeft krijgt een duidelijke melding dat hij de winnaar is.<br/> - De speler die het spel verloren heeft, krijgt een duidelijke melding dat hij de verliezer is.<br/>- Een knop wordt beschikbaar waarmee de speler kan terugkeren naar de wachtruimte (waiting. room). Verder is er geen interactie meer mogelijk in de spelpagina.|
 | Backend URL         | http://{host}:{port}/api/Game/{gameId}       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
