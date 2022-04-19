@@ -2,7 +2,7 @@
 
 De backend is een webapplicatie waarmee je via het HTTP(S) protocol kan communiceren. Als je de applicatie start dan kan je HTTP requests sturen naar https://localhost:5001.
 De backend maakt gebruik van het .NET Core MVC framework. Dit framework zal pas later in de opleiding aan bod komen. Daarom hebben we alles wat met het MVC framework te maken heeft, reeds geïmplementeerd.
-Er zitten echter wel (heel wat) gaten in de code. Deze gaten zal je met je kennis van .NET Essentials moeten opvullen.
+Er zitten echter wel (heel wat) gaten in de code. Deze gaten zal je met je kennis van .NET Essentials en/of eigen opzoekwerk moeten opvullen.
 
 ## Installatie
 
