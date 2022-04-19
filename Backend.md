@@ -22,12 +22,9 @@ Om een .NET Core webapplicatie te kunnen bouwen moeten de nodige componenten in 
 ![Choose workloads](images/vs_components.png)
 
 * Klik rechts onder op de knop om de wijzigingen door te voeren.
-* Surf naar https://dotnet.microsoft.com/download en installeer de .NET Core 3.1 **SDK**. Let op: kies voor de **SDK** niet de _Runtime_.
+* Surf naar https://dotnet.microsoft.com/download en installeer de .NET 6.0 **SDK**. Let op: kies voor de **SDK** niet de _Runtime_.
 
-![Download .NET Core 3.1](images/download_dotnet.png)
-![Download .NET Core 3.1](images/download_dotnet2.png)
-![Download .NET Core 3.1](images/download_dotnet3.png)
-![Download .NET Core 3.1](images/download_dotnet4.png)
+![Download .NET 6](images/download_dotnet.png)
 
 ## Automatische testen
 
