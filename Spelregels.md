@@ -1,6 +1,6 @@
 # Lingo: De spelregels
 
-Twee spelers starten een spel op en spelen tegen elkaar. De speler die als eerste LINGO scoort, wint het spel.
+Twee spelers starten een spel op en spelen tegen elkaar. De speler die na 4 puzzels het meeste punten heeft, wint het spel.
 
 ## Lingokaarten
 
