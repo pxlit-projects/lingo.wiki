@@ -66,7 +66,7 @@
 | Deadline            | Week 3                                                       |
 | Acceptatie criteria | - Er wordt een foutmelding getoond indien er gegevens ontbreken.<br />- Er wordt een foutmelding getoond wanneer de inloggegevens niet correct zijn.<br />- De waiting room pagina wordt getoond indien een speler correct is ingelogd.<br/> - Wanneer de quizmaster met email *quizmaster@pxl.be* correct is ingelogd wordt de pagina quizmaster.html getoond. |
 | Frontend pagina's   | index.html<br/>js/login.js                                   |
-| Backend URL         | GET http://{host}:{port}/api/Authentication/token                |
+| Backend URL         | POST http://{host}:{port}/api/Authentication/token                |
 
 ### <a name="story3">User story 3</a>
 
