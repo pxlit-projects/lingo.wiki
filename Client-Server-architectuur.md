@@ -8,7 +8,7 @@ Wanneer je een Twitter(of Instagram)-bericht de wereld instuurt, dan zal de app 
 
 Het is de taak van de server om jouw bericht op te slaan en toegankelijk te maken voor anderen. 
 
-Gelijkaardig aan Twitter, gaat onze toepassing een server en een client gedeelte hebben. Het server gedeelte bevat de code om alle vragen (requests) van onze client, een website, te behandelen. Sommige gegevens, zoals geregistreerde spelers, worden door de server opgeslaan/geladen in een databank. Andere gegevens, zoals de gestartte spelletjes en de positie van de schepen, houdt de server bij in het geheugen terwijl de deze actief is. Dit betekent dat gebruikers wel gekend blijven als je de server herstart, maar de gegevens van de spelletjes gaan verloren bij een herstart. 
+Gelijkaardig aan Twitter, gaat onze toepassing een server en een client gedeelte hebben. Het server gedeelte bevat de code om alle vragen (requests) van onze client, een website, te behandelen. Sommige gegevens, zoals geregistreerde spelers, worden door de server opgeslaan/geladen in een databank. Andere gegevens, zoals de gestartte spelletjes en de punten van de spelers, houdt de server bij in het geheugen terwijl de deze actief is. Dit betekent dat gebruikers wel gekend blijven als je de server herstart, maar de gegevens van de spelletjes gaan verloren bij een herstart. 
 
 Met de term **backend** bedoelen we de server van onze toepassing. Deze term slaat op het feit dat de gebruiker niet (rechtstreeks) in aanraking komt met dit gedeelte van onze toepassing.
 
