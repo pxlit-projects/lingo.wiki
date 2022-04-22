@@ -77,18 +77,18 @@ De _GameService_ class coördineert. Dat wil zeggen dat hij veel verantwoordelij
 De _GameService_ doet alles met 3 instanties van objecten die worden doorgegeven via de constructor:
 * een instantie van een class die _IGameRepository_ implementeert. 
 Hiermee kan een nieuw spel opgeslagen worden in het geheugen en terug opgehaald worden. 
-De concrete instantie zal van het type Lingo.Infrastructure.Storage.InMemoryGameRepository_ zijn.
+De concrete instantie zal van het type _Lingo.Infrastructure.Storage.InMemoryGameRepository_ zijn.
 * een instantie van een class die _IGameFactory_ implementeert. 
 Hiermee kan een _Game_ aangemaakt worden. 
-De concrete instantie zal van het type Lingo.Domain.GameFactory_ zijn.
+De concrete instantie zal van het type _Lingo.Domain.GameFactory_ zijn.
 * een instantie van een class die _IPuzzleService_ implementeert. 
 
 De PuzzleService zorgt voor het genereren van de letterpuzzels. 
-De _Puzzleservice doet alles met 2 instanties van objecten die worden doorgegeven via de constructor
-* een instantie van de class die IWordDictionaryRepository implementeert. 
+De _Puzzleservice_ doet alles met 2 instanties van objecten die worden doorgegeven via de constructor
+* een instantie van de class die _IWordDictionaryRepository_ implementeert. 
 Hiermee worden de dictionaries geladen, deze worden ingelezen uit de WordDictionary txt files. De dictionaries bevatten alle mogelijke woorden die in de puzzel kunnen opgenomen worden.
 De concrete instantie zal van het type _Lingo.Infrastructure.Storage.InMemoryWordDictionaryRepository_ zijn.
-* een instantie van de class die IPuzzleFactory implementeert.
+* een instantie van de class die _IPuzzleFactory_ implementeert.
 Hiermee wordt een woordpuzzel gecreëerd. 
 De concrete instantie zal van het type _Lingo.Domain.Puzzle.PuzzleFactory_ zijn.
 
