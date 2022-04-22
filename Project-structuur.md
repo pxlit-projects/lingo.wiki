@@ -87,10 +87,10 @@ De PuzzleService zorgt voor het genereren van de letterpuzzels.
 De _Puzzleservice doet alles met 2 instanties van objecten die worden doorgegeven via de constructor
 * een instantie van de class die IWordDictionaryRepository implementeert. 
 Hiermee worden de dictionaries geladen, deze worden ingelezen uit de WordDictionary txt files. De dictionaries bevatten alle mogelijke woorden die in de puzzel kunnen opgenomen worden.
-De concrete instantie zal van het type Lingo.Infrastructure.Storage.InMemoryWordDictionaryRepository_ zijn.
+De concrete instantie zal van het type _Lingo.Infrastructure.Storage.InMemoryWordDictionaryRepository_ zijn.
 * een instantie van de class die IPuzzleFactory implementeert.
 Hiermee wordt een woordpuzzel gecreëerd. 
-De concrete instantie zal van het type Lingo.Domain.Puzzle.PuzzleFactory_ zijn.
+De concrete instantie zal van het type _Lingo.Domain.Puzzle.PuzzleFactory_ zijn.
 
 De gegeven code zorgt er al voor dat de juiste instanties van de juiste classes doorgegeven worden aan de constructor. 
 Jij moet deze instanties nu nog correct gebruiken. Laat je leiden door de automatische testen...
