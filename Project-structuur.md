@@ -45,7 +45,7 @@ Hieronder vind je een overzicht van de methodes die worden uitgevoerd:
 | GET https://localhost:5001/api/game/my-scheduled-games  | GetMyGames                | GameController           | Haal de games op die de huidige speler kan spelen                                                                                        |
 | GET https://localhost:5001/api/game/{id}                | GetGame                   | GameController          | Haalt info op over het spel                                                                                   |
 | POST https://localhost:5001/api/games/{id}/submit-answer| SubmitAnswer              | GameController          | Een antwoord geven voor de huidige puzzel van het spel                                                           |
-| GET https://localhost:5001/api/games/{id}/grab-ball     | GrabBall                  | GameController          | Een bal rapen uit de ballenbak
+| POST https://localhost:5001/api/games/{id}/grab-ball    | GrabBall                  | GameController          | Een bal rapen uit de ballenbak
 | GET https://localhost:5001/api/home/ping                | Ping                      | HomeController           | Endpoint om te controleren of de applicatie nog draait                                                         |
 
 
