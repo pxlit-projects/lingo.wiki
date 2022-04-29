@@ -8,6 +8,7 @@
 | [Story 1](#story1) | Als gebruiker kan ik mij registreren.                        |
 | [Story 2](#story2) | Als geregistreerde gebruiker kan ik inloggen.                |
 | [Story 3](#story3) | Als quizmaster krijg ik een overzicht van alle geregistreerde spelers. |
+| [Story 3b](#story3b) | Als quizmaster kan ik de spelers filteren. |
 | [Story 4](#story4) | Als quizmaster kan ik een spel aanmaken voor twee geregistreerde spelers. |
 | [Story 5](#story5) | Als speler krijg ik een overzicht van alle spellen die voor mij zijn aangemaakt door de quizmaster. |
 | [Story 6](#story6) | Als speler kan ik één van de voor mij aangemaakte spellen openen.  |
@@ -79,10 +80,24 @@
 | Type                | Frontend (Backend is reeds volledig)                               |
 | Script              | Als ingelogde quizmaster kan ik op de quizmaster pagina een overzicht zien van alle geregistreerde spelers. |
 | Deadline            | Week 5                                                       |
-| Acceptatie criteria | - Wanneer een speler is geregistreerd in het systeem, wordt zijn naam zichtbaar voor de quizmaster. |
+| Acceptatie criteria | - Alle spelers (behalve de quizmaster) worden getoond als de pagina laad. |
 | Backend URL         | GET http://{host}:{port}/api/Quizmaster/users                |
 | Frontend pagina's   | quizmaster.html<br/>js/quizmaster.js                         |
 
+### <a name="story3b">User story 3b</a>
+
+#### Beschrijving
+
+| Story ID            | 3b                                                            |
+| :------------------ | :----------------------------------------------------------- |
+| Naam                | Als quizmaster kan ik de spelers filteren. |
+| Screen              | Quizmaster screen                                            |
+| Type                | Frontend (Backend is reeds volledig)                               |
+| Script              | Als ingelogde quizmaster kan ik op de quizmaster pagina de spelers filteren op email en/of gebruikersnaam. |
+| Deadline            | Week 5                                                       |
+| Acceptatie criteria | - Door in een invulveld een zoektekst te plaatsen en op een filterknop te klikken, worden enkel de spelers getoond die de zoektekst in hun email of naam hebben. |
+| Backend URL         | GET http://{host}:{port}/api/Quizmaster/users?filter={zoektekst}                |
+| Frontend pagina's   | quizmaster.html<br/>js/quizmaster.js   
 
 ### <a name="story4">User story 4</a>
 
