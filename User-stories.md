@@ -199,7 +199,7 @@
 | Type                | Frontend en backend                                          |
 | Script              | Als speler zie ik duidelijk of het mijn beurt is om een woord te raden. Ik kan een woord intypen en het versturen naar de backend ter controle. Indien het woord niet correct is, krijg ik een nieuwe poging om te raden. Ik krijg maximaal 5 pogingen om het woord te raden. Bij iedere gok die ik waag wordt er aangegeven welke letters correct zijn en op de juiste plaats staan én welke letters voorkomen in het te raden woord. |
 | Deadline            | Week 5          |
-| Acceptatie criteria | - Als het mijn beurt is kan ik een antwoord intypen en doorsturen.<br/> - Als speler zie ik duidelijk welke letters correct zijn en op de juiste plaats staan.<br/> - Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> - Als speler krijg ik maximaal 5 pogingen om het woord te raden.|
+| Acceptatie criteria | - Als het mijn beurt is kan ik een antwoord intypen en doorsturen.<br/> - Als speler zie ik duidelijk welke letters correct zijn en op de juiste plaats staan.<br/> - Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> - Als speler krijg ik maximaal 5 pogingen om het woord te raden.</br> - Als ik een woord ingeef dat niet bestaat in het woordenboek, gaat de beurt naar de andere speler.|
 | Backend URL         | POST http://{host}:{port}/api/Game/{gameId}/submit-answer       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
@@ -264,7 +264,7 @@
 | Type                | Frontend en backend                                          |
 | Script              | Als mijn tegenstander binnen 5 pogingen het woord niet heeft geraden, is het mijn beurt om te raden. Ik krijg een extra letter te zien, met name de eerste letter van het te raden woord die nog niet onthuld is. Als er slechts één letter ontbreekt, wordt er geen extra letter onthuld. Ik krijg maar 1 poging om het woord te raden. |
 | Deadline            | Week 7                                                      |
-| Acceptatie criteria | - Het is mijn beurt als mijn tegenstander het woord niet in 5 pogingen heeft geraden.<br/> - Er worden geen extra letters onthuld als er nog 1 letter geraden ontbreekt. <br/> - Er wordt een extra letter onthuld als er 2 of meer letters geraden moeten worden. <br/> - Ik krijg 1 poging om het woord te raden. Raad ik het woord, dan krijg ik 25 punten en blijf ik aan de beurt. Raad ik het woord niet, dan gaat de beurt naar mijn tegenstander. - Als ik een woord ingeef dat niet bestaat in het woordenboek, gaat de beurt naar de andere speler.|
+| Acceptatie criteria | - Het is mijn beurt als mijn tegenstander het woord niet in 5 pogingen heeft geraden.<br/> - Er worden geen extra letters onthuld als er nog 1 letter geraden ontbreekt. <br/> - Er wordt een extra letter onthuld als er 2 of meer letters geraden moeten worden. <br/> - Ik krijg 1 poging om het woord te raden. Raad ik het woord, dan krijg ik 25 punten en blijf ik aan de beurt. Raad ik het woord niet, dan gaat de beurt naar mijn tegenstander. |
 | Backend URL         | http://{host}:{port}/api/Game/{gameId}/submit-answer<br/>http://{host}:{port}/api/Game/{gameId}   |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
