@@ -199,7 +199,7 @@
 | Type                | Frontend en backend                                          |
 | Script              | Als speler zie ik duidelijk of het mijn beurt is om een woord te raden. Ik kan een woord intypen en het versturen naar de backend ter controle. Indien het woord niet correct is, krijg ik een nieuwe poging om te raden. Ik krijg maximaal 5 pogingen om het woord te raden. Bij iedere gok die ik waag wordt er aangegeven welke letters correct zijn en op de juiste plaats staan én welke letters voorkomen in het te raden woord. |
 | Deadline            | Week 5          |
-| Acceptatie criteria | - Als het mijn beurt is kan ik een antwoord intypen en doorsturen.<br/> - Als speler zie ik duidelijk welke letters correct zijn en op de juiste plaats staan.<br/> - Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> - Als speler krijg ik maximaal 5 pogingen om het woord te raden.</br> - Als ik een woord ingeef dat niet bestaat in het woordenboek, gaat de beurt naar de andere speler.|
+| Acceptatie criteria | - Als het mijn beurt is kan ik een antwoord intypen en doorsturen.<br/> - Als speler zie ik duidelijk welke letters correct zijn en op de juiste plaats staan.<br/> - Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> - Als speler krijg ik maximaal 5 pogingen om het woord te raden.<br/> - Als ik een woord ingeef dat niet bestaat in het woordenboek, gaat de beurt naar de andere speler.|
 | Backend URL         | POST http://{host}:{port}/api/Game/{gameId}/submit-answer       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
