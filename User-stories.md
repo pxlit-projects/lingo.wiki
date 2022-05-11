@@ -220,8 +220,6 @@
   - [ ] \_10\_SubmitAnswer\_AnswerInLowerCase\_ShouldConvertAnswerToUpperCase
   - [ ] \_11\_SubmitAnswer\_LengthOfAnswerIsNotTheSameAsLengthOfSolution\_ShouldNotRegisterAGuessAndIndicateThatTheTurnIsLost
   - [ ] \_12\_SubmitAnswer\_WordNotInDictionary\_ShouldNotRegisterAGuessAndIndicateThatTheTurnIsLost
-  - [ ] \_13\_SubmitAnswer\_Already4GuessesMade\_AnswerIsAnIncorrectExistingWord\_ShouldRegisterAFifthGuessAndIndicateThatTheTurnIsLost
-  - [ ] \_14\_SubmitAnswer\_Already5GuessesMadeByOpponent\_AnswerIsAnIncorrectExistingWord\_ShouldRegisterASixthGuessAndKeepTheTurn
   - [ ] \_15\_SubmitAnswer\_ShouldRevealTheCorrectlyPositionedLetters
   - [ ] \_16\_IsFinished\_WordNotGuessedYetAndLessThan6GuessesMade\_ShouldReturnFalse
   - [ ] \_17\_IsFinished\_WordWasGuessed\_ShouldReturnTrue
@@ -266,7 +264,7 @@
 | Type                | Frontend en backend                                          |
 | Script              | Als mijn tegenstander binnen 5 pogingen het woord niet heeft geraden, is het mijn beurt om te raden. Ik krijg een extra letter te zien, met name de eerste letter van het te raden woord die nog niet onthuld is. Als er slechts één letter ontbreekt, wordt er geen extra letter onthuld. Ik krijg maar 1 poging om het woord te raden. |
 | Deadline            | Week 7                                                      |
-| Acceptatie criteria | - Het is mijn beurt als mijn tegenstander het woord niet in 5 pogingen heeft geraden.<br/> - Er worden geen extra letters onthuld als er nog 1 letter geraden ontbreekt. <br/> - Er wordt een extra letter onthuld als er 2 of meer letters geraden moeten worden. <br/> - Ik krijg 1 poging om het woord te raden. Raad ik het woord, dan krijg ik 25 punten en blijf ik aan de beurt. Raad ik het woord niet, dan gaat de beurt naar mijn tegenstander.|
+| Acceptatie criteria | - Het is mijn beurt als mijn tegenstander het woord niet in 5 pogingen heeft geraden.<br/> - Er worden geen extra letters onthuld als er nog 1 letter geraden ontbreekt. <br/> - Er wordt een extra letter onthuld als er 2 of meer letters geraden moeten worden. <br/> - Ik krijg 1 poging om het woord te raden. Raad ik het woord, dan krijg ik 25 punten en blijf ik aan de beurt. Raad ik het woord niet, dan gaat de beurt naar mijn tegenstander. - Als ik een woord ingeef dat niet bestaat in het woordenboek, gaat de beurt naar de andere speler.|
 | Backend URL         | http://{host}:{port}/api/Game/{gameId}/submit-answer<br/>http://{host}:{port}/api/Game/{gameId}   |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
@@ -276,7 +274,8 @@
 - StandardWordPuzzleTests
   - [ ] \_19\_RevealPart\_ShouldRevealTheFirstLetterThatIsNotRevealedYet
   - [ ] \_20\_RevealPart\_OnlyOneLetterNotRevealed\_ShouldDoNothing
-
+  - [ ] \_13\_SubmitAnswer\_Already4GuessesMade\_AnswerIsAnIncorrectExistingWord\_ShouldRegisterAFifthGuessAndIndicateThatTheTurnIsLost
+  - [ ] \_14\_SubmitAnswer\_Already5GuessesMadeByOpponent\_AnswerIsAnIncorrectExistingWord\_ShouldRegisterASixthGuessAndKeepTheTurn
 
 ### <a name="story10">User story 10</a>
 
