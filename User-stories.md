@@ -51,7 +51,7 @@
 | Deadline             | week 3                                                       |
 | Acceptance  criteria | - Er wordt een foutboodschap getoond indien er gegevens ontbreken.<br />- Er wordt een foutboodschap getoond indien beide paswoorden niet overeenkomen.<br />- Er wordt een foutboodschap getoond indien het wachtwoord te kort is.<br />- Er wordt een foutboodschap getoond indien er een fout is opgetreden in de backend bij het registeren van de gebruiker.<br />- Het login-scherm wordt getoond indien de registratie van de gebruiker correct is verlopen. Het e-mailadres van de geregistreerde gebruiker is reeds ingevuld zodat hij enkel zijn wachtwoord moet invullen. |
 | Frontend pagina's    | register.html<br/>js/register.js                             |
-| Backend URL          | POST http://{host}:{port}/api/Authentication/register             |
+| Backend URL          | POST https://{host}:{port}/api/Authentication/register             |
 
 
 ### <a name="story2">User story 2</a>
@@ -67,7 +67,7 @@
 | Deadline            | Week 3                                                       |
 | Acceptatie criteria | - Er wordt een foutmelding getoond indien er gegevens ontbreken.<br />- Er wordt een foutmelding getoond wanneer de inloggegevens niet correct zijn.<br />- De waiting room pagina wordt getoond indien een speler correct is ingelogd.<br/> - Wanneer de quizmaster met email *quizmaster@pxl.be* correct is ingelogd wordt de pagina quizmaster.html getoond. |
 | Frontend pagina's   | index.html<br/>js/login.js                                   |
-| Backend URL         | POST http://{host}:{port}/api/Authentication/token                |
+| Backend URL         | POST https://{host}:{port}/api/Authentication/token                |
 
 ### <a name="story3">User story 3</a>
 
@@ -81,7 +81,7 @@
 | Script              | Als ingelogde quizmaster kan ik op de quizmaster pagina een overzicht zien van alle geregistreerde spelers. |
 | Deadline            | Week 5                                                       |
 | Acceptatie criteria | - Alle spelers (behalve de quizmaster) worden getoond als de pagina laad. |
-| Backend URL         | GET http://{host}:{port}/api/Quizmaster/users                |
+| Backend URL         | GET https://{host}:{port}/api/Quizmaster/users                |
 | Frontend pagina's   | quizmaster.html<br/>js/quizmaster.js                         |
 
 ### <a name="story3b">User story 3b</a>
@@ -96,7 +96,7 @@
 | Script              | Als ingelogde quizmaster kan ik op de quizmaster pagina de spelers filteren op email en/of gebruikersnaam. |
 | Deadline            | Week 5                                                       |
 | Acceptatie criteria | - Door in een invulveld een zoektekst te plaatsen en op een filterknop te klikken, worden enkel de spelers getoond die de zoektekst in hun email of naam hebben. |
-| Backend URL         | GET http://{host}:{port}/api/Quizmaster/users?filter={zoektekst}                |
+| Backend URL         | GET https://{host}:{port}/api/Quizmaster/users?filter={zoektekst}                |
 | Frontend pagina's   | quizmaster.html<br/>js/quizmaster.js   
 
 ### <a name="story4">User story 4</a>
@@ -111,7 +111,7 @@
 | Script              | Als quizmaster kan ik twee spelers selecteren uit de lijst van geregistreerde spelers waarna de knop "Start spel" enabled wordt. Wanneer op de knop "Start spel" wordt gedrukt, dan wordt in de backend een nieuw Game aangemaakt voor de geselecteerde spelers en opgeslagen in de databank. Er worden 4 puzzels (StandardWordPuzzle) met woorden van 5 letters aangemaakt die tijdens het spel opgelost moeten worden. Dit zijn de standaardwaarden voor GameSettings. Voor beide spelers wordt een lingo-kaart gegenereerd met nummers. Eén speler krijgt een kaart met even nummers, de andere spelers krijgt een kaart met enkel oneven nummers. |
 | Deadline            | Week 5                                                       |
 | Acceptatie criteria | - De quizmasters ziet alle geregistreerde spelers.<br/>- De quizmaster selecteert 2 spelers en maakt een nieuw spel aan. Een melding verschijnt wanneer het spel correct is aangemaakt in de backend. |
-| Backend URL         | POST http://{host}:{port}/api/Quizmaster/createGame           |
+| Backend URL         | POST https://{host}:{port}/api/Quizmaster/createGame           |
 | Frontend pagina's   | quizmaster.html<br/>js/quizmaster.js                                   |
 
 #### Backend testen
@@ -162,7 +162,7 @@
 | Script              | Als speler zie ik in de waiting room alle spellen die de quizmaster voor mij heeft aangemaakt.  |
 | Deadline            | Week 5                                                       |
 | Acceptatie criteria | - De speler ziet alle spellen die voor hem zijn aangemaakt.|
-| Backend URL         | http://{host}:{port}/api/Game/my-scheduled-games       |
+| Backend URL         | GET https://{host}:{port}/api/Game/my-scheduled-games       |
 | Frontend pagina's   | waitingroom.html<br/>js/waitingroom.js                   |
 
 #### Backend testen
@@ -181,7 +181,7 @@
 | Script              | Als speler open ik één van de voor mij aangemaakt vanuit de waiting room pagina. Aan de hand van het gameId worden alle gegevens van het spel opgehaald uit de backend. De speler krijgt de reeds onthulde letters van het huidige te raden woord te zien.|
 | Deadline            | Week 5                                                       |
 | Acceptatie criteria | - De speler kan ik de details van een spel opvragen.<br/> - Als speler zie ik de reeds onthulde letters van het huidige te raden woord.|
-| Backend URL         | GET http://{host}:{port}/api/Game/{gameId}       |
+| Backend URL         | GET https://{host}:{port}/api/Game/{gameId}       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
@@ -200,7 +200,7 @@
 | Script              | Als speler zie ik duidelijk of het mijn beurt is om een woord te raden. Ik kan een woord intypen en het versturen naar de backend ter controle. Indien het woord niet correct is, krijg ik een nieuwe poging om te raden. Ik krijg maximaal 5 pogingen om het woord te raden. Bij iedere gok die ik waag wordt er aangegeven welke letters correct zijn en op de juiste plaats staan én welke letters voorkomen in het te raden woord. |
 | Deadline            | Week 5          |
 | Acceptatie criteria | - Als het mijn beurt is kan ik een antwoord intypen en doorsturen.<br/> - Als speler zie ik duidelijk welke letters correct zijn en op de juiste plaats staan.<br/> - Als speler zie ik duidelijk welke letters voorkomen in het woord, maar nog niet op de juiste plaats staan.<br/> - Als speler krijg ik maximaal 5 pogingen om het woord te raden.<br/> - Als ik een woord ingeef dat niet bestaat in het woordenboek, gaat de beurt naar de andere speler.|
-| Backend URL         | POST http://{host}:{port}/api/Game/{gameId}/submit-answer       |
+| Backend URL         | POST https://{host}:{port}/api/Game/{gameId}/submit-answer       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
@@ -238,7 +238,7 @@
 | Script              | Als speler slaag ik erin om het woord binnen 5 pogingen te raden. Hierdoor scoor ik 25 punten. Op elk moment tijdens het spelen van het spel is mijn score zichtbaar. |
 | Deadline            | Week 7                                                      |
 | Acceptatie criteria | - Als speler krijg ik 25 punten om binnen 5 pogingen het woord te raden.<br/> - Mijn huidige score is zichtbaar. |
-| Backend URL         | POST http://{host}:{port}/api/Game/{gameId}/submit-answer<br/>GET http://{host}:{port}/api/Game/{gameId}   |
+| Backend URL         | POST https://{host}:{port}/api/Game/{gameId}/submit-answer<br/>GET https://{host}:{port}/api/Game/{gameId}   |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
@@ -265,7 +265,7 @@
 | Script              | Als mijn tegenstander binnen 5 pogingen het woord niet heeft geraden, is het mijn beurt om te raden. Ik krijg een extra letter te zien, met name de eerste letter van het te raden woord die nog niet onthuld is. Als er slechts één letter ontbreekt, wordt er geen extra letter onthuld. Ik krijg maar 1 poging om het woord te raden. |
 | Deadline            | Week 7                                                      |
 | Acceptatie criteria | - Het is mijn beurt als mijn tegenstander het woord niet in 5 pogingen heeft geraden.<br/> - Er worden geen extra letters onthuld als er nog 1 letter geraden ontbreekt. <br/> - Er wordt een extra letter onthuld als er 2 of meer letters geraden moeten worden. <br/> - Ik krijg 1 poging om het woord te raden. Raad ik het woord, dan krijg ik 25 punten en blijf ik aan de beurt. Raad ik het woord niet, dan gaat de beurt naar mijn tegenstander. |
-| Backend URL         | http://{host}:{port}/api/Game/{gameId}/submit-answer<br/>http://{host}:{port}/api/Game/{gameId}   |
+| Backend URL         | POST https://{host}:{port}/api/Game/{gameId}/submit-answer<br/>GET https://{host}:{port}/api/Game/{gameId}   |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
@@ -289,7 +289,7 @@
 | Script              | Als speler zie ik mijn kaart met nummers. De kaart heeft een grootte van 5 x 5. Wanneer een kaart wordt aangemaakt met even of oneven nummers worden er ook 8 nummers reeds weggestreept. Deze weggestreepte nummers mogen geen Lingo vormen (volledige rij, kolom of diagonaal weggestreept). De weggestreepte nummers worden duidelijk weergegeven. |
 | Deadline            | Week 7                                                       |
 | Acceptatie criteria | - Als speler kan ik mijn kaart met nummer raadplegen.<br/>- Als speler zie ik duidelijk welke nummers reeds zijn weggestreept.|
-| Backend URL         | http://{host}:{port}/api/Game/{gameId}       |
+| Backend URL         | GET https://{host}:{port}/api/Game/{gameId}       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
@@ -309,7 +309,7 @@
 | Script              | Wanneer ik een woordpuzzel correct heb opgelost, krijg ik 2 kansen om een bal te rapen uit mijn ballenbak. Mijn ballenbak bevat blauwe ballen met alle niet-doorkruiste nummers die op mijn kaart staan en 3 rode ballen. Wanneer ik een blauwe bal raap, wordt het nummer van de geraapte bal weggestreept op mijn kaart.  |
 | Deadline            | Week 7                                                       |
 | Acceptatie criteria | - Als ik een woordpuzzel correct heb opgelost, krijg ik 2 kansen om een bal te rapen uit mijn ballenbak.<br/> - Als ik een bal raap, krijg ik duidelijk te zien welke bal ik heb genomen.<br/> - Het nummer dat op de blauwe bal staat, wordt weggestreept van mijn kaart.|
-| Backend URL         | POST http://{host}:{port}/api/Game/{gameId}/grab-ball       |
+| Backend URL         | POST https://{host}:{port}/api/Game/{gameId}/grab-ball       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
@@ -352,7 +352,7 @@
 | Script              | Als speler mag ik 2 ballen rapen uit mijn ballenbak wanneer ik een woordspel correct heb opgelost. Wanneer ik een rode bal neem uit de ballenbak, dan mag ik geen ballen meer nemen uit de ballenbak en gaat de beurt naar mijn tegenstander. |
 | Deadline            | Week 7                                                     |
 | Acceptatie criteria | - Als ik een rode bal neem uit de ballenbak, gaat de beurt naar mijn tegenstander.<br/> - Als ik een rode bal neem uit de ballenbak, verlies ik mijn resterende kansen om een bal te rapen uit de ballenbak.|
-| Backend URL         | POST http://{host}:{port}/api/Game/{gameId}/grab-ball       |
+| Backend URL         | POST https://{host}:{port}/api/Game/{gameId}/grab-ball       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
@@ -371,7 +371,7 @@
 | Script              | Als speler die een bal mag rapen, kan ik met het rapen van een blauwe bal lingo scoren. Lingo betekent dat alle 5 de nummers op een rij, kolom of diagonaal zijn doorstreept. Wanneer ik lingo scoor krijg ik 100 punten. Vervolgens wordt er een nieuwe kaart aangemaakt waarop weer 8 cijfers worden doorstreept. De 8 doorstreepte cijfers mogen geen lingo geven. |
 | Deadline            | Week 7                                                       |
 | Acceptatie criteria | - Als speler die ballen mag rapen uit mijn ballenbak, neem ik een bal waardoor ik lingo scoor.<br/> - Door het scoren van lingo krijg ik 100 punten.<br/> - Nadat ik lingo heb gescoord wordt er een nieuwe kaart aangemaakt waarop weer 8 nummers worden weggestreept (die geen lingo vormen). <br/> - Als ik nog resterende beurten heb om ballen te rapen, dan mag ik die nog gebruiken.  |
-| Backend URL         | POST http://{host}:{port}/api/Game/{gameId}/grab-ball       |
+| Backend URL         | POST https://{host}:{port}/api/Game/{gameId}/grab-ball       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
@@ -396,7 +396,7 @@
 | Script              | Het spel is afgelopen als het vooropgestelde aantal woordspelletjes (default 4) is gespeeld en de spelers geen ballen meer mogen rapen uit hun ballenbak. Zodra het spel is afgelopen krijgen beide spelers hun eindscore en de eindscore van hun tegenstander te zien. De spelers zien duidelijk wie de winnaar is van het spel. |
 | Deadline            | Week 7                                                       |
 | Acceptatie criteria | - Zodra het spel is afgelopen krijgen de spelers hun eindscore te zien.<br/> - De speler die gewonnen heeft krijgt een duidelijke melding dat hij de winnaar is.<br/> - De speler die het spel verloren heeft, krijgt een duidelijke melding dat hij de verliezer is.<br/>- Een knop wordt beschikbaar gemaakt waarmee de speler kan terugkeren naar de wachtruimte (waiting. room). Verder is er geen interactie meer mogelijk in de spelpagina.|
-| Backend URL         | GET http://{host}:{port}/api/Game/{gameId}       |
+| Backend URL         | GET https://{host}:{port}/api/Game/{gameId}       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
 #### Backend testen
