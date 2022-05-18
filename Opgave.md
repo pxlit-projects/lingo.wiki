@@ -71,6 +71,7 @@ We geven enkele ideeën, maar jullie zijn zeker vrij om - in samenspraak met de 
 * Animatie bij het tonen van de overeenkomende letters (verschijnen, geluid)
 * Het "kraken": de tegenspeler kan 1x in het spel de beurt van de tegenspeler kapen en een antwoord geven op de huidige puzzel
 * Ranking van spelers bijhouden
+  * In _GameService.cs_ zal je gebruik kunnen maken van de _AdjustRankingAfterGame_ methode van de _IUserRepository_ die geïnjecteerd wordt in de constructor. De implementatie van _IUserRepository_, namelijk _UserDbRepository_ (in het Infrastructure project) verzorgt het ophalen van de gebruikers van een spel en alle gebruikers met een ranking tussen die twee gebruikers. De methode gebruikt een _IRangingStrategy_ implementatie die de ranking van de gebruikers wijzigt. Vervolgens worden alle wijzigingen opgeslagen in de databank. Wat jij nog moet doen is de logica in _RankingStrategy_ implementeren.
 * Spelen tegen een AI
 * De applicatie hosten op een server
 * Chatfunctie
