@@ -64,17 +64,20 @@ Wanneer de minimale vereisten van hierboven voldaan zijn, kunnen er extra's naar
 
 We geven enkele ideeën, maar jullie zijn zeker vrij om - in samenspraak met de docenten - een eigen idee als extra te implementeren.
 
-* Custom game met allerlei settings voor lengte van woorden, aantal puzzels, ...
-* Speciale puzzels toevoegen aan het spel (bv. 10-letter woord waarbij de letters 1 voor 1 verschijnen)
-* Speciale ballen toevoegen (bv. 3 groene ballen = bonus, blauwe bal met vraagteken = nummer kiezen om weg te strepen, ...)
-* Beperkte tijd om te antwoorden
-* Animatie bij het tonen van de overeenkomende letters (verschijnen, geluid)
-* Het "kraken": de tegenspeler kan 1x in het spel de beurt van de tegenspeler kapen en een antwoord geven op de huidige puzzel
-* Ranking van spelers bijhouden
+* Custom game met allerlei settings voor lengte van woorden, aantal puzzels, ... (1-2 punten)
+* Speciale puzzels toevoegen aan het spel (bv. 10-letter woord waarbij de letters 1 voor 1 verschijnen) (1-3 punten, afhankelijk van de complexiteit van de puzzel)
+* Speciale ballen toevoegen (bv. 3 groene ballen = bonus, blauwe bal met vraagteken = nummer kiezen om weg te strepen, ...) (1-2 punten)
+* Beperkte tijd om te antwoorden (1 punt)
+* Animatie bij het tonen van de overeenkomende letters (verschijnen, geluid) (1 punt)
+* Het "kraken": de tegenspeler kan 1x in het spel de beurt van de tegenspeler kapen en een antwoord geven op de huidige puzzel (2 punten)
+* Ranking van spelers bijhouden (1-2 punten, afhankelijk van de complexiteit van het ranking algoritme)
   * In _GameService.cs_ zal je gebruik kunnen maken van de _AdjustRankingAfterGame_ methode van de _IUserRepository_ die geïnjecteerd wordt in de constructor. De implementatie van _IUserRepository_, namelijk _UserDbRepository_ (in het Infrastructure project) verzorgt het ophalen van de gebruikers van een spel en alle gebruikers met een ranking tussen die twee gebruikers. De methode gebruikt een _IRangingStrategy_ implementatie die de ranking van de gebruikers wijzigt. Vervolgens worden alle wijzigingen opgeslagen in de databank. Wat jij nog moet doen is de logica in _RankingStrategy_ implementeren.
-* Spelen tegen een AI
-* De applicatie hosten op een server
-* Chatfunctie
+* Spelen tegen een AI (2-5 punten, afhankelijk van de intelligentie van de AI)
+* De applicatie hosten op een server (al dan niet met behulp van Docker containers)  (2 punten)
+  * Indien het niet lukt om te hosten op een server, maar wel lokaal de applicatie in containers te laten draaien, verdien je 1 punt (i.p.v. 2)
+* Chatfunctie (2 punten)
+* Visualiseren van de lopende spelen voor de quizmaster (1 punt)
+* Responsiveness. De UI past zich aan de grote van het scherm aan. (1-2 punten)
 * ...
 
 ### Wat met kleinere of grotere teams?
