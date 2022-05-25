@@ -370,7 +370,7 @@
 | Type                | Frontend en backend                                          |
 | Script              | Als speler die een bal mag rapen, kan ik met het rapen van een blauwe bal lingo scoren. Lingo betekent dat alle 5 de nummers op een rij, kolom of diagonaal zijn doorstreept. Wanneer ik lingo scoor krijg ik 100 punten. Vervolgens wordt er een nieuwe kaart aangemaakt waarop weer 8 cijfers worden doorstreept. De 8 doorstreepte cijfers mogen geen lingo geven. |
 | Deadline            | Week 7                                                       |
-| Acceptatie criteria | - Als speler die ballen mag rapen uit mijn ballenbak, neem ik een bal waardoor ik lingo scoor.<br/> - Door het scoren van lingo krijg ik 100 punten.<br/> - Nadat ik lingo heb gescoord wordt er een nieuwe kaart aangemaakt waarop weer 8 nummers worden weggestreept (die geen lingo vormen). <br/> - Als ik nog resterende beurten heb om ballen te rapen, dan mag ik die nog gebruiken.  |
+| Acceptatie criteria | - Als speler die ballen mag rapen uit mijn ballenbak, neem ik een bal waardoor ik lingo scoor.<br/> - Door het scoren van lingo krijg ik 100 punten.<br/> - Nadat ik lingo heb gescoord wordt er een nieuwe kaart aangemaakt waarop weer 8 nummers worden weggestreept (die geen lingo vormen). <br/> - Als ik nog resterende beurten heb om ballen te rapen, dan vervallen deze en start een nieuw woord.  |
 | Backend URL         | POST https://{host}:{port}/api/Game/{gameId}/grab-ball       |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
