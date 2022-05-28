@@ -264,7 +264,7 @@
 | Type                | Frontend en backend                                          |
 | Script              | Als mijn tegenstander binnen 5 pogingen het woord niet heeft geraden, is het mijn beurt om te raden. Ik krijg een extra letter te zien, met name de eerste letter van het te raden woord die nog niet onthuld is. Als er slechts één letter ontbreekt, wordt er geen extra letter onthuld. Ik krijg maar 1 poging om het woord te raden. |
 | Deadline            | Week 7                                                      |
-| Acceptatie criteria | - Het is mijn beurt als mijn tegenstander het woord niet in 5 pogingen heeft geraden.<br/> - Er worden geen extra letters onthuld als er nog 1 letter geraden ontbreekt. <br/> - Er wordt een extra letter onthuld als er 2 of meer letters geraden moeten worden. <br/> - Ik krijg 1 poging om het woord te raden. Raad ik het woord, dan krijg ik 25 punten en blijf ik aan de beurt. Raad ik het woord niet, dan gaat de beurt naar mijn tegenstander. |
+| Acceptatie criteria | - Het is mijn beurt als mijn tegenstander het woord niet in 5 pogingen heeft geraden.<br/> - Er worden geen extra letters onthuld als er nog 1 letter geraden ontbreekt. <br/> - Er wordt een extra letter onthuld als er 2 of meer letters geraden moeten worden. <br/> - Ik krijg 1 poging om het woord te raden. Raad ik het woord, dan krijg ik 25 punten en blijf ik aan de beurt. Raad ik het woord niet, dan behoud ik de beurt maar krijg ik geen punten. |
 | Backend URL         | POST https://{host}:{port}/api/Game/{gameId}/submit-answer<br/>GET https://{host}:{port}/api/Game/{gameId}   |
 | Frontend pagina's   | game.html<br/>js/game.js                   |
 
